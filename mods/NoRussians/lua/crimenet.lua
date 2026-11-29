@@ -1,6 +1,6 @@
 -- Crime.net markers: colour the host name and marker of flagged lobbies (red for Russia, yellow for
 -- Ukraine), warn when you open a Russian host's lobby, and remove lobbies at once when hiding is on and a
--- lookup comes back Russian. The host's flag and the click-to-open-profile are Player Flags' part.
+-- lookup comes back Russian. Flags and click-to-open-profile belong to the Player Flags mod.
 pcall(dofile, ModPath .. "lua/core.lua")
 -- dofile does not pass return values through in the game, so read the global the core sets.
 local NR = rawget(_G, "NoRussians")

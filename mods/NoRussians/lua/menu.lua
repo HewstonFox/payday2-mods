@@ -17,16 +17,9 @@ Hooks:Add("LocalizationManagerPostInit", "NoRussians_Loc", function(loc)
 end)
 
 Hooks:Add("MenuManagerInitialize", "NoRussians_Menu", function(menu_manager)
-	if not NR:pf() then
-		NR:log("Player Flags is not installed: No Russians needs it for the Steam profile country and does nothing")
-	end
-
 	MenuCallbackHandler.norussians_toggle = function(self, item)
 		NR.settings[item:name()] = item:value() == "on"
-		local pf = NR:pf()
-		if pf then
-			pf:changed(nil) -- recolour names on screen
-		end
+		NR:changed(nil) -- recolour names on screen
 	end
 
 	MenuCallbackHandler.norussians_save = function(self, item)

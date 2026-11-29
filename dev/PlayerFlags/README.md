@@ -41,8 +41,9 @@ Global `PlayerFlags` (mod priority 100, so it loads before mods with a lower pri
 | `PlayerFlags:chat_peer()` | the peer whose chat message is being shown, during `ChatManager:receive_message_by_peer` |
 | `PlayerFlags:refresh_lobby_name(peer_id)` | redraw a lobby name (`ContractBoxGui:update_character`) |
 
-No Russians uses `lookup`/`entry` for the country, `add_profile_extra` for its profile-language guess and `changed`
-after a player's mod list arrives (to recolour names). It never adds or changes flags.
+No Russians works without Player Flags (it has its own copy of the lookup). When both are installed it uses
+`lookup`/`entry` for the country, `add_profile_extra` for its profile-language guess and `changed` after a player's
+mod list arrives (to recolour names), so each profile is fetched once. It never adds or changes flags.
 
 ## Other mods
 

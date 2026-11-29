@@ -1,9 +1,9 @@
 {
 	"name": "No Russians",
-	"description": "Marks Russian lobbies and players red (Ukrainian ones yellow) using the country in their public Steam profile, and can hide Russian lobbies or kick Russian players. Needs the Player Flags mod for the country lookup; No Russians itself does nothing with flags. Private profiles and profiles without a country are never hidden or kicked, and neither are your Steam friends.",
+	"description": "Marks Russian lobbies and players red (Ukrainian ones yellow) using the country in their public Steam profile, and can hide Russian lobbies, warn before joining them, or kick Russian players. Works on its own; with the Player Flags mod installed both share one country lookup. Private profiles and profiles without a country are never hidden or kicked (unless you opt in to acting on a Russian translation mod), and neither are your Steam friends.",
 	"author": "Hewston",
 	"contact": "",
-	"version": "0.9.0",
+	"version": "1.0.0",
 	"blt_version": 2,
 	"priority": -10,
 	"color": "1 0.85 0",

@@ -1,5 +1,5 @@
--- Chat: show a flagged player's name in the highlight colour in the lobby and in-heist chat. Player Flags
--- draws the flag and tells us whose message it is (PlayerFlags:chat_peer()). Only your own screen changes.
+-- Chat: show a flagged player's name in the highlight colour in the lobby and in-heist chat. Only your own
+-- screen changes.
 pcall(dofile, ModPath .. "lua/core.lua")
 -- dofile does not pass return values through in the game, so read the global the core sets.
 local NR = rawget(_G, "NoRussians")
@@ -8,6 +8,19 @@ if not NR then
 	return
 end
 NR:pf()
+
+-- Whose message is being shown, while receive_message_by_peer runs.
+local receive_message_by_peer = ChatManager.receive_message_by_peer
+
+function ChatManager:receive_message_by_peer(channel_id, peer, ...)
+	local previous = NR._chat_peer
+	NR._chat_peer = peer
+	local ok, err = pcall(receive_message_by_peer, self, channel_id, peer, ...)
+	NR._chat_peer = previous
+	if not ok then
+		error(err)
+	end
+end
 
 local receive_message = ChatManager._receive_message
 

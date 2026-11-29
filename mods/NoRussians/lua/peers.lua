@@ -1,4 +1,4 @@
--- Players joining your lobby or game: once Player Flags has their profile country, highlight them (chat
+-- Players joining your lobby or game: once their profile country is known, highlight them (chat
 -- notice, coloured name in the lobby and chat) or, when you host and kicking is on, kick them.
 pcall(dofile, ModPath .. "lua/core.lua")
 -- dofile does not pass return values through in the game, so read the global the core sets.
@@ -59,7 +59,7 @@ function NR:on_peer_result(peer_id, uid)
 	if self:is_russian(uid) and self.settings.announce_players then
 		self:notify(self:text("nr_msg_russian_player", { NAME = peer:name() }))
 	end
-	-- Player Flags redraws the lobby name (and so our colour) after every lookup by itself.
+	self:refresh_lobby_name(peer_id)
 end
 
 -- Players send their mod list after joining; each mod arrives through register_mod.
@@ -72,16 +72,12 @@ local function on_mods_changed(peer)
 	for _, mod in ipairs(peer:synced_mods() or {}) do
 		table.insert(names, mod.name or mod.id)
 	end
-	-- Redraws the flag and name through Player Flags when the guess changes. Epic players have no
-	-- Steam id Player Flags knows, so redraw their lobby name here.
 	NR:note_mods(key, names)
 	NR:check_kick(peer:id(), key) -- with act_on_likely, a Russian translation mod is enough
-	if not NR.is_steam_id(key) then
-		local peer_id = peer:id()
-		DelayedCalls:Add("NoRussians_mods_" .. tostring(peer_id), 0.5, function()
-			NR:refresh_lobby_name(peer_id)
-		end)
-	end
+	local peer_id = peer:id()
+	DelayedCalls:Add("NoRussians_mods_" .. tostring(peer_id), 0.5, function()
+		NR:refresh_lobby_name(peer_id)
+	end)
 end
 
 if NetworkPeer and NetworkPeer.register_mod then

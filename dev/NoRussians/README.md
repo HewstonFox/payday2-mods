@@ -1,8 +1,9 @@
 # No Russians
 
-SuperBLT mod. **Needs [Player Flags](../PlayerFlags/README.md)**, which looks up the country on each player's public
-Steam profile and caches it; without it No Russians does nothing. No Russians itself never draws or changes flags.
-Settings in Mod Options > No Russians. Private profiles, profiles without a country and Epic crossplay players are unknown and never hidden or
+SuperBLT mod, works on its own. It reads the country on each player's public Steam profile
+(`steamcommunity.com/profiles/<id>?xml=1`, no API key) and caches it for 2 days in `mods/saves/no_russians_cache.json`
+(`lua/service.lua`). When [Player Flags](../PlayerFlags/README.md) is installed too, No Russians uses its lookup and
+cache instead, so each profile is fetched once. No Russians never draws flags. Settings in Mod Options > No Russians. Private profiles, profiles without a country and Epic crossplay players are unknown and never hidden or
 kicked; Steam friends are never hidden or kicked either.
 
 - Crime.net: Russian hosts red, Ukrainian yellow, optional hiding (`NetworkMatchMakingSTEAM:is_server_ok`), and a
@@ -17,14 +18,15 @@ kicked; Steam friends are never hidden or kicked either.
   for Epic crossplay players (keyed by their Epic id, see NR.peer_key). The name check never counts for that. No IP or
   other network data is used.
 
-It plugs into Player Flags through `lookup`/`entry` (the country), `add_profile_extra` (profile-language guess, kept in
-Player Flags' cache as `h`) and `changed` (recolour after a player's mod list arrives). Before 0.8.0 the lookup and the
-flags lived here; Player Flags imports the old `no_russians_cache.json` once.
+`NR:svc()` is the country service in use: Player Flags if installed, otherwise `NR.own` from `lua/service.lua`. Both
+offer `lookup`/`entry`/`status`/`code_for_country` (the country), `add_profile_extra` (profile-language guess, cached
+as `h`) and `add_listener`/`changed` (recolour after a lookup or after a player's mod list arrives). The chat sender
+is captured by No Russians' own `chat.lua`.
 
 ```
 mods/NoRussians/         the mod (installed to PAYDAY 2/mods/NoRussians)
 dev/NoRussians/scripts/  make_no_russians_icon.py
-dev/NoRussians/tests/    norussians_test.lua (loads mods/PlayerFlags first)
+dev/NoRussians/tests/    norussians_standalone_test.lua (alone), norussians_test.lua (with mods/PlayerFlags)
 ```
 
 ## Building
@@ -33,5 +35,5 @@ From the workspace root (`payday2-mods`), with `python` meaning `tools/pyenv/Scr
 
 ```powershell
 python -I dev/NoRussians/scripts/make_no_russians_icon.py
-./build.ps1 -Mods PlayerFlags,NoRussians
+./build.ps1 -Mods NoRussians              # or -Mods PlayerFlags,NoRussians
 ```

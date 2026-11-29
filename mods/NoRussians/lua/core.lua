@@ -1,6 +1,7 @@
 -- Shared state for No Russians. Every hook file dofile()s this; it only initialises once.
--- The Steam profile lookup, the country cache and every flag come from the Player Flags mod (global
--- PlayerFlags); No Russians adds the Russian/Ukrainian highlight, guesses, hiding, the join warning and kicking.
+-- The country comes from each player's public Steam profile: through the Player Flags mod when it is installed
+-- (one lookup and cache for both mods), otherwise through No Russians' own copy in lua/service.lua.
+-- No Russians never draws flags.
 -- Private profiles and profiles without a country are "unknown" and never hidden or kicked.
 if rawget(_G, "NoRussians") then
 	return NoRussians
@@ -9,7 +10,7 @@ end
 NoRussians = {}
 local NR = NoRussians
 
-NR.VERSION = "0.9.0"
+NR.VERSION = "1.0.0"
 NR.mod_path = ModPath
 NR.settings_file = SavePath .. "no_russians.json"
 
@@ -40,7 +41,7 @@ NR.ukrainian_words = { "ukrain", "україн", "Україн", "украин",
 NR.ignored_mods = { ["no russians"] = true, ["player flags"] = true }
 
 NR._mod_hints = {} -- steam id -> "ru" | "ua" from the mods they run (this session only)
-NR._pending_listeners = {} -- add_listener() calls made before Player Flags loaded
+NR._listeners = {} -- fn(id, entry) after every lookup and every change, whichever service runs it
 
 function NR:log(msg)
 	log("[No Russians] " .. tostring(msg))
@@ -168,25 +169,36 @@ function NR.parse_mods_string(str)
 	return names
 end
 
--- Player Flags, once its global exists. No Russians only uses its country lookup; it never touches flags.
--- It has a higher mod priority, so it normally loads first; the hook
--- files still call this lazily in case a No Russians hook runs before any Player Flags hook.
+local function emit(id, entry)
+	for _, fn in ipairs(NR._listeners) do
+		local ok, err = pcall(fn, id, entry)
+		if not ok then
+			NR:log("listener error: " .. tostring(err))
+		end
+	end
+end
+
+-- Public profile without a country: keep the language guess (not the text) with the cached profile.
+local function profile_extra(xml, entry)
+	if entry.s == "none" and xml:find("<profile>", 1, true) then
+		entry.h = NR.profile_hint(xml)
+	end
+end
+
+-- Player Flags, when installed (its global exists once any of its hook files ran). Optional.
 function NR:pf()
 	local pf = rawget(_G, "PlayerFlags")
 	if pf and not self._pf_attached then
 		self._pf_attached = true
-		-- Public profile without a country: keep the language guess (not the text) in Player Flags' cache.
-		pf:add_profile_extra(function(xml, entry)
-			if entry.s == "none" and xml:find("<profile>", 1, true) then
-				entry.h = NR.profile_hint(xml)
-			end
-		end)
-		for _, fn in ipairs(self._pending_listeners) do
-			pf:add_listener(fn)
-		end
-		self._pending_listeners = {}
+		pf:add_profile_extra(profile_extra)
+		pf:add_listener(emit)
 	end
 	return pf
+end
+
+-- The country service in use: Player Flags if installed, otherwise our own (lua/service.lua).
+function NR:svc()
+	return self:pf() or self.own
 end
 
 function NR.is_steam_id(id)
@@ -230,44 +242,46 @@ function NR:note_mods(id, names)
 	local hint = self.mods_hint(names)
 	if self._mod_hints[id] ~= hint then
 		self._mod_hints[id] = hint
-		local pf = self:pf()
-		if pf then
-			pf:changed(id) -- recolour their name
+		local svc = self:svc()
+		if svc then
+			svc:changed(id) -- recolour their name
 		end
 	end
 end
 
--- Calls cb(id, entry) once the profile is in (see PlayerFlags:lookup).
+-- Calls cb(id, entry) once the profile is in; immediately when cached.
 function NR:lookup(id, cb)
-	local pf = self:pf()
-	if pf then
-		pf:lookup(id, cb)
+	local svc = self:svc()
+	if svc then
+		svc:lookup(id, cb)
 	end
 end
 
--- fn(id, entry) after every lookup and every change (id nil = everyone). Kept until Player Flags loads.
+-- fn(id, entry) after every lookup and every change (id nil = everyone).
 function NR:add_listener(fn)
-	local pf = self:pf()
-	if pf then
-		pf:add_listener(fn)
-	else
-		table.insert(self._pending_listeners, fn)
+	table.insert(self._listeners, fn)
+end
+
+function NR:changed(id)
+	local svc = self:svc()
+	if svc then
+		svc:changed(id)
 	end
 end
 
 function NR:entry(id)
-	local pf = self:pf()
-	return pf and pf:entry(id)
+	local svc = self:svc()
+	return svc and svc:entry(id)
 end
 
 -- "ru", "ua", "other", "unknown" (private, no country set, or not looked up yet).
 function NR:classify(id)
-	local pf = self:pf()
-	local e = pf and pf:entry(id)
+	local svc = self:svc()
+	local e = svc and svc:entry(id)
 	if not e or e.s ~= "country" then
 		return "unknown"
 	end
-	local code = pf:code_for_country(e.c)
+	local code = svc:code_for_country(e.c)
 	if code == "RU" then
 		return "ru"
 	end
@@ -284,11 +298,11 @@ function NR:status(id)
 	if guess then
 		return "nr_status_likely_" .. guess, {}
 	end
-	local pf = self:pf()
-	if pf then
-		return pf:status(id)
+	local svc = self:svc()
+	if svc then
+		return svc:status(id)
 	end
-	return "nr_status_no_player_flags", {}
+	return "nr_status_checking", {}
 end
 
 function NR.name_looks_russian(name)
@@ -367,16 +381,17 @@ function NR:any_player_feature()
 	return s.highlight_players or s.kick_players or s.announce_players or s.show_likely
 end
 
--- The peer whose chat message is being shown (set by Player Flags), or nil.
+-- The peer whose chat message is being shown (set by chat.lua, or by Player Flags), or nil.
 function NR:chat_peer()
 	local pf = self:pf()
-	return pf and pf:chat_peer()
+	return self._chat_peer or (pf and pf.chat_peer and pf:chat_peer()) or nil
 end
 
+-- Redraw a lobby player's name (ContractBoxGui), which re-applies our colour.
 function NR:refresh_lobby_name(peer_id)
-	local pf = self:pf()
-	if pf then
-		pf:refresh_lobby_name(peer_id)
+	local gui = managers.menu_component and managers.menu_component._contract_gui
+	if gui and gui.update_character then
+		pcall(gui.update_character, gui, peer_id)
 	end
 end
 
@@ -407,10 +422,11 @@ function NR:notify(msg)
 end
 
 NR:load()
-if NR:pf() then
-	NR:log("loaded v" .. NR.VERSION)
-else
-	NR:log("loaded v" .. NR.VERSION .. ", waiting for Player Flags")
+pcall(dofile, NR.mod_path .. "lua/service.lua")
+if NR.own then
+	NR.own:add_profile_extra(profile_extra)
+	NR.own:add_listener(emit)
 end
+NR:log("loaded v" .. NR.VERSION .. (NR:pf() and ", using Player Flags' country lookup" or ""))
 
 return NR

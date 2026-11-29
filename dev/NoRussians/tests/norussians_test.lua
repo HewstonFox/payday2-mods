@@ -1,4 +1,4 @@
--- Offline test for mods/NoRussians on top of mods/PlayerFlags: classification, guesses, decisions, the guess
+-- Offline test for mods/NoRussians with mods/PlayerFlags installed (see norussians_standalone_test.lua for alone): classification, guesses, decisions, the guess
 -- flag and profile hint it gives Player Flags, and the lobby filter. Player Flags' own tests cover the lookup.
 local fails = 0
 local function check(name, got, want)
@@ -25,7 +25,8 @@ dofile(NRMOD .. "lua/core.lua")
 local NR = NoRussians
 check("no player flags yet", NR:pf(), nil)
 check("unknown without player flags", NR:classify("76561198000000001"), "unknown")
-check("status without player flags", (NR:status("76561198000000001")), "nr_status_no_player_flags")
+check("own service without player flags", NR:svc(), NR.own)
+check("status without player flags", (NR:status("76561198000000001")), "nr_status_checking")
 local early_heard
 NR:add_listener(function(id) early_heard = id end)
 
@@ -35,6 +36,7 @@ local PF = PlayerFlags
 local clock = 1000000
 PF.now = function() return clock end
 check("attaches to player flags", NR:pf(), PF)
+check("uses player flags once installed", NR:svc(), PF)
 check("attaches once", #PF._profile_extras, 1)
 check("adds no flag fallback", #PF._flag_fallbacks, 0)
 NR:pf()
