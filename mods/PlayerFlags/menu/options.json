@@ -1,0 +1,72 @@
+{
+	"menu_id": "playerflags_options",
+	"parent_menu_id": "blt_options",
+	"title": "pf_menu_title",
+	"description": "pf_menu_desc",
+	"back_callback": "playerflags_save",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "enabled",
+			"title": "pf_opt_enabled",
+			"description": "pf_opt_enabled_desc",
+			"callback": "playerflags_toggle",
+			"value": "enabled"
+		},
+		{
+			"type": "divider",
+			"size": 8
+		},
+		{
+			"type": "toggle",
+			"id": "crimenet",
+			"title": "pf_opt_crimenet",
+			"description": "pf_opt_crimenet_desc",
+			"callback": "playerflags_toggle",
+			"value": "crimenet"
+		},
+		{
+			"type": "toggle",
+			"id": "lobby",
+			"title": "pf_opt_lobby",
+			"description": "pf_opt_lobby_desc",
+			"callback": "playerflags_toggle",
+			"value": "lobby"
+		},
+		{
+			"type": "toggle",
+			"id": "chat",
+			"title": "pf_opt_chat",
+			"description": "pf_opt_chat_desc",
+			"callback": "playerflags_toggle",
+			"value": "chat"
+		},
+		{
+			"type": "toggle",
+			"id": "hud",
+			"title": "pf_opt_hud",
+			"description": "pf_opt_hud_desc",
+			"callback": "playerflags_toggle",
+			"value": "hud"
+		},
+		{
+			"type": "toggle",
+			"id": "open_profile",
+			"title": "pf_opt_open_profile",
+			"description": "pf_opt_open_profile_desc",
+			"callback": "playerflags_toggle",
+			"value": "open_profile"
+		},
+		{
+			"type": "divider",
+			"size": 16
+		},
+		{
+			"type": "button",
+			"id": "clear_cache",
+			"title": "pf_opt_clear_cache",
+			"description": "pf_opt_clear_cache_desc",
+			"callback": "playerflags_clear_cache"
+		}
+	]
+}

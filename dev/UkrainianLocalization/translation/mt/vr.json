@@ -1,0 +1,886 @@
+{
+ "010f809a1ae3d8ce": {
+  "en": "Belt snap angle",
+  "uk": "Кут застібки ременя"
+ },
+ "0b6006d2440a9eed": {
+  "en": "Grip to adjust distance",
+  "uk": "Ручка для регулювання відстані"
+ },
+ "0cf132974170fefc": {
+  "en": "Tablet hand",
+  "uk": "Таблетка рука"
+ },
+ "0cfbb6a155e30bf8": {
+  "en": "Reset all",
+  "uk": "Скинути все"
+ },
+ "0e961de34aabbc4a": {
+  "en": "Aim stabilisation",
+  "uk": "Стабілізація прицілу"
+ },
+ "1352340c9afd7923": {
+  "en": "Release to set",
+  "uk": "Відпустіть, щоб встановити"
+ },
+ "1574b8c6935c44e5": {
+  "en": "Dash to get up!",
+  "uk": "Кинься вставати!"
+ },
+ "15dfdc04a61df7fc": {
+  "en": "UI Belt",
+  "uk": "UI пояс"
+ },
+ "17a047a16d2aac68": {
+  "en": "Displays VR-specific information in desktop mode",
+  "uk": "Відображає інформацію про VR у режимі робочого столу"
+ },
+ "18897304fe93c8a2": {
+  "en": "Save layout",
+  "uk": "Зберегти макет"
+ },
+ "1940d8789cf3ef50": {
+  "en": "Advanced",
+  "uk": "Просунутий"
+ },
+ "19419ccbd4d2162f": {
+  "en": "Grip to adjust height",
+  "uk": "Ручка для регулювання висоти"
+ },
+ "1a0b3ace2b071586": {
+  "en": "Keep items in hand",
+  "uk": "Тримайте речі в руках"
+ },
+ "1b67cc4dc59eda95": {
+  "en": "Slow",
+  "uk": "Повільно"
+ },
+ "1c653dd32595df0c": {
+  "en": "Secure the loot",
+  "uk": "Захистіть здобич"
+ },
+ "1cfaed287d13706d": {
+  "en": "Dashzone size",
+  "uk": "Розмір Dashzone"
+ },
+ "1d017848659dd520": {
+  "en": "Player height",
+  "uk": "Висота гравця"
+ },
+ "1de1fadfcd51f77f": {
+  "en": "VR Settings",
+  "uk": "Налаштування VR"
+ },
+ "1ff485bbd9a880d1": {
+  "en": "BASIC: Every kill while aiming down sights will regenerate ##$stamina;## stamina.",
+  "uk": "ОСНОВНЕ: кожне вбивство під час прицілювання відновить ##$stamina;## витривалості."
+ },
+ "20224e2a104cfb4f": {
+  "en": "Assault US",
+  "uk": "Напад на США"
+ },
+ "2199660839998d37": {
+  "en": "Deployable",
+  "uk": "Розгортається"
+ },
+ "219f4f05c5a1febb": {
+  "en": "Cancel",
+  "uk": "Скасувати"
+ },
+ "24071622a1bf0c0e": {
+  "en": "Throwable",
+  "uk": "Кидковий"
+ },
+ "24a5ee842981c33f": {
+  "en": "After dashing the player will regenerate from ##$min;## up to a maximum of ##$max;## armor depending on the amount of stamina consumed. Can only occur ##$restores;## times every ##$time;## seconds.",
+  "uk": "Після ривка гравець відновить броню від ##$min;## до максимум ##$max;## залежно від кількості спожитої витривалості. Може виникати лише ##$restores;## разів кожні ##$time;## секунд."
+ },
+ "24d1f65710074632": {
+  "en": "Weapon hand",
+  "uk": "Рука зброї"
+ },
+ "25dea91911f17b85": {
+  "en": "Left",
+  "uk": "Ліворуч"
+ },
+ "2860792f5d558393": {
+  "en": "Edit layout",
+  "uk": "Редагувати макет"
+ },
+ "294562737daac25b": {
+  "en": "Show VR descriptions",
+  "uk": "Показати описи VR"
+ },
+ "2a19642dcba7280b": {
+  "en": "Automatic dash allows you to keep the thumb stick or Y button pressed down to initiate a new dash as soon as your dash ability has refilled.",
+  "uk": "Автоматичний ривок дозволяє утримувати джойстик або кнопку Y натиснутими, щоб розпочати новий ривок, щойно ваша здатність ривка буде поповнена."
+ },
+ "2b35dab50e3b9312": {
+  "en": "Automatic dash",
+  "uk": "Автоматична панель"
+ },
+ "2c987745df5b0b86": {
+  "en": "Respawn in",
+  "uk": "Відродження в"
+ },
+ "2dcf51f78cd7a9c5": {
+  "en": "3. Let your arms rest by your sides.",
+  "uk": "3. Розташуйте руки по боках."
+ },
+ "300b6dba488880d3": {
+  "en": "Press $BTN_INTERACT; to choose Assault RUS",
+  "uk": "Натисніть $BTN_INTERACT;, щоб вибрати Assault RUS"
+ },
+ "3220d0b074bbb91b": {
+  "en": "Addition in VR:",
+  "uk": "Доповнення у VR:"
+ },
+ "32c93ac503f4c604": {
+  "en": "Kills",
+  "uk": "Вбиває"
+ },
+ "335c4cf593c27477": {
+  "en": "do it",
+  "uk": "зробити це"
+ },
+ "336415a9ea5c6b34": {
+  "en": "Grip toggle",
+  "uk": "Перемикач ручки"
+ },
+ "34ccc84307854fe1": {
+  "en": "Choosing right hand",
+  "uk": "Вибір правої руки"
+ },
+ "34cf422dd3ce0ab3": {
+  "en": "Reset",
+  "uk": "Скинути"
+ },
+ "34d3ce4d41364b07": {
+  "en": "The dash zone is the circular area at the center of the track pad that initiates dash movements.$NL;$NL;If you use dash + direct movement, you can tweak the size of this area so that the dash and direct movement controls overlap.",
+  "uk": "Зона тире — це кругла область у центрі трекпада, яка ініціює переміщення тире.$NL;$NL;Якщо ви використовуєте тире + прямий рух, ви можете налаштувати розмір цієї області так, щоб елементи керування тире та прямий рух накладалися."
+ },
+ "35135ac8ec24dc8b": {
+  "en": "Bag",
+  "uk": "Сумка"
+ },
+ "38649b340ae7fd33": {
+  "en": "Please stand straight, look forward and perform the following arm gestures.",
+  "uk": "Будь ласка, станьте прямо, подивіться вперед і виконайте наступні жести руками."
+ },
+ "386ce0fafb61d096": {
+  "en": "Start calibration",
+  "uk": "Почніть калібрування"
+ },
+ "39d5f1e7ebb9199d": {
+  "en": "Comfort camera",
+  "uk": "Комфортна камера"
+ },
+ "3a890eb895f58ef3": {
+  "en": "The dash effect is now from ##$min;## up to a maximum of ##$max;##.",
+  "uk": "Ефект тире тепер становить від ##$min;## до максимуму ##$max;##."
+ },
+ "3b067ed39e78bcdf": {
+  "en": "If you are using dash + direct movement, the dead zone is the size of circular area in the center of the track pad that won't initiate a direct movement.",
+  "uk": "Якщо ви використовуєте тире + прямий рух, мертва зона — це розмір круглої області в центрі треку, яка не ініціює прямий рух."
+ },
+ "3c40281a717dfd46": {
+  "en": "Player height",
+  "uk": "Висота гравця"
+ },
+ "3cba4d6e4cd1edcb": {
+  "en": "ACE: The decreased accuracy penalty lasts from ##$min;## up to a maximum of ##$max;## seconds after dashing.",
+  "uk": "ACE: штраф за знижену влучність триває від ##$min;## до максимум ##$max;## секунд після ривка."
+ },
+ "3d82a28e50686f8e": {
+  "en": "The distance from shoulder to shoulder",
+  "uk": "Відстань від плеча до плеча"
+ },
+ "3eb27e13f601ced5": {
+  "en": "Height from shoulder to head",
+  "uk": "Висота від плеча до голови"
+ },
+ "4118d379a282b550": {
+  "en": "$version; has less effect in VR",
+  "uk": "$version; має менший ефект у VR"
+ },
+ "415eed51627da325": {
+  "en": "$version; has no effect in VR",
+  "uk": "$version; не діє у VR"
+ },
+ "425a458f2ba46769": {
+  "en": "Weapon hand",
+  "uk": "Рука зброї"
+ },
+ "44c803ec2623ef98": {
+  "en": "This controls how many degrees the player rotates when pressing the rotate buttons on the touch controller.",
+  "uk": "Це визначає, на скільки градусів повертається плеєр під час натискання кнопок обертання на сенсорному контролері."
+ },
+ "44fc99403ade9387": {
+  "en": "Press start calibration and follow the on screen instructions. The software will automatically calculate your arm length, shoulder to head distance and shoulder width.",
+  "uk": "Натисніть «Почати калібрування» та дотримуйтесь інструкцій на екрані. Програма автоматично обчислить вашу довжину руки, відстань від плеча до голови та ширину плечей."
+ },
+ "496e0d81838cb7bf": {
+  "en": "Grip to steer",
+  "uk": "Ручка для керування"
+ },
+ "4b2d954df25ff59a": {
+  "en": "Loose Cash",
+  "uk": "Вільна готівка"
+ },
+ "4b50ae56ea0f3980": {
+  "en": "Movement",
+  "uk": "Рух"
+ },
+ "4e1c0ffeff7577d7": {
+  "en": "The dash effect is now from ##$min;## up to a maximum of ##$max;##.",
+  "uk": "Ефект тире тепер становить від ##$min;## до максимуму ##$max;##."
+ },
+ "4ef6923d7de5d806": {
+  "en": "Assault RUS",
+  "uk": "Штурм РУС"
+ },
+ "4ff6356cdba73a8b": {
+  "en": "Arm length",
+  "uk": "Довжина руки"
+ },
+ "517458e6163892f7": {
+  "en": "Hold $BTN_INTERACT; to choose the $HAND; hand",
+  "uk": "Утримуйте $BTN_INTERACT;, щоб вибрати руку $HAND;"
+ },
+ "52927cc65540bd0d": {
+  "en": "Cash Stolen",
+  "uk": "Вкрадено готівку"
+ },
+ "530476bb3b2c4adc": {
+  "en": "Dash + Direct movement allows you to directly control your movement by sliding your finger across the off-hand track pad.$NL;$NL;If you touch the track pad in the center dead zone, you will initiate a dash movement.$NL;$NL;If you slide your finger out towards the edge of the track pad in any direction, you will start to move in that direction.",
+  "uk": "Переміщення Dash + Direct дозволяє безпосередньо керувати рухом, проводячи пальцем по трекпеду поза рукою.$NL;$NL;Якщо ви торкнетеся трекпада в центральній мертвій зоні, ви почнете рух тире.$NL;$NL;Якщо ви посунете палець до краю трекпада в будь-якому напрямку, ви почнете рухатися в цьому напрямку."
+ },
+ "540e98f9524e990e": {
+  "en": "Length of right/left arm from shoulder to hand",
+  "uk": "Довжина правої/лівої руки від плеча до кисті"
+ },
+ "54a762ac88ed12a0": {
+  "en": "Right",
+  "uk": "правильно"
+ },
+ "562086ce761d397c": {
+  "en": "Dash + Direct",
+  "uk": "Тире + прямий"
+ },
+ "570af56e0b8ffbe9": {
+  "en": "Collision fadeout turns the screen black when you collide with a solid object.$NL;$NL;Stepped fadeout means that the fadeout will increase in discrete steps as you get close to colliding.",
+  "uk": "Затухання при зіткненні робить екран чорним під час зіткнення з твердим об’єктом.$NL;$NL;Ступінчасте затухання означає, що згасання поступово збільшується, коли ви наближаєтеся до зіткнення."
+ },
+ "57479feb40190089": {
+  "en": "Procedural arm animation",
+  "uk": "Анімація процедурної руки"
+ },
+ "5849a9589cb58894": {
+  "en": "Grip toggle",
+  "uk": "Перемикач ручки"
+ },
+ "595172c7798ce3b4": {
+  "en": "Sharpshooter",
+  "uk": "Снайпер"
+ },
+ "5a3776e5e78ee909": {
+  "en": "Auto reload",
+  "uk": "Автоматичне перезавантаження"
+ },
+ "5bc216d35255ed67": {
+  "en": "After using a throwable or deployable item, you automatically get another in your hand right away. $NL;$NL;Dismiss the item with the grip buttons on the same hand.",
+  "uk": "Після використання предмета, який можна кинути або розгортати, ви автоматично одразу отримуєте інший у свої руки. $NL;$NL;Відхилити елемент за допомогою кнопок на одній руці."
+ },
+ "5c0928097925bba0": {
+  "en": "Loot the vault",
+  "uk": "Пограбуйте сховище"
+ },
+ "5ca9beb5f3eb1639": {
+  "en": "Procedural arm animation",
+  "uk": "Анімація процедурної руки"
+ },
+ "5e6eb6745512cf0b": {
+  "en": "Belt layout",
+  "uk": "Розкладка пояса"
+ },
+ "5fb5616f3ffafbcb": {
+  "en": "Grip to select",
+  "uk": "Ручка для вибору"
+ },
+ "5fdf2ff67746aee4": {
+  "en": "Rotate player angle",
+  "uk": "Поверніть кут гравця"
+ },
+ "6101200742a639d0": {
+  "en": "Shoulder to head",
+  "uk": "Плече до голови"
+ },
+ "616273d3ee69631d": {
+  "en": "Calibrate height",
+  "uk": "Відкалібруйте висоту"
+ },
+ "63dd571d50222e66": {
+  "en": "Calibrate",
+  "uk": "Відкалібрувати"
+ },
+ "651c819cf6638b80": {
+  "en": "Instant",
+  "uk": "Миттєво"
+ },
+ "6577756bf2bc5ec9": {
+  "en": "ACE: The increased dodge chance lasts from ##$min;## up to a maximum of ##$max;## seconds after dashing.",
+  "uk": "ACE: підвищений шанс ухилення триває від ##$min;## до максимум ##$max;## секунд після ривка."
+ },
+ "668bdfb3d8f5d611": {
+  "en": "ACE: Every kill while aiming down sights will regenerate ##$stamina;## stamina.",
+  "uk": "ACE: кожне вбивство під час прицілювання відновить ##$stamina;## витривалості."
+ },
+ "69092c39da071d69": {
+  "en": "Hold $BTN_INTERACT; to choose the left hand",
+  "uk": "Утримуйте $BTN_INTERACT;, щоб вибрати ліву руку"
+ },
+ "6b0f1392ef19ac42": {
+  "en": "After dashing the player will gain from ##$min;## up to a maximum of ##$max;## dodge for ##$time;## seconds depending on the amount of stamina consumed.",
+  "uk": "Після ривка гравець отримає від ##$min;## до максимум ##$max;## ухилення протягом ##$time;## секунд залежно від кількості витраченої витривалості."
+ },
+ "6b1fbe9a9ed3bd2a": {
+  "en": "Perk",
+  "uk": "Перк"
+ },
+ "6b2239fe2b39ac89": {
+  "en": "Grip to adjust size",
+  "uk": "Ручка для регулювання розміру"
+ },
+ "6b3e6a5548846c0c": {
+  "en": "Your weapon hand holds, fires and interacts with your equipped weapon. Press trigger to fire, grip to reload, track pad left to toggle fire mode, and track pad right to toggle gadgets.",
+  "uk": "Ваша рука тримає зброю, стріляє та взаємодіє з вашою оснащеною зброєю. Натисніть курок, щоб стріляти, рукоятку, щоб перезарядити, трекпед ліворуч, щоб перемкнути режим стрільби, і трекпед праворуч, щоб перемикати гаджети."
+ },
+ "6c7aa16487e93431": {
+  "en": "Dash in deadzone",
+  "uk": "Тире в мертвій зоні"
+ },
+ "6c9344b602a3bd34": {
+  "en": "Collision teleport",
+  "uk": "Телепорт зіткнення"
+ },
+ "6efd243cd5cec9a3": {
+  "en": "Required VR Settings",
+  "uk": "Необхідні налаштування VR"
+ },
+ "70c7e55cf61749c0": {
+  "en": "Not available in VR",
+  "uk": "Недоступно у VR"
+ },
+ "72d1f6249ae90fa1": {
+  "en": "Aim stabilisation removes some of the physical jitter from your hand movements, and smooths the motion allowing for more precise in-game control and aiming.",
+  "uk": "Стабілізація прицілювання усуває деяке фізичне тремтіння від рухів вашої руки та згладжує рух, дозволяючи точніше контролювати та прицілюватися в грі."
+ },
+ "73674b4a566f97b3": {
+  "en": "right",
+  "uk": "правильно"
+ },
+ "73d28737271d9abf": {
+  "en": "BASIC: Every kill while aiming down sights will regenerate ##$stamina_percentage;## stamina.$NL;Every ##$stamina;## points of stamina consumed by dashing will refill ##$ammo;## of their ammo pool to single shot weapons.$NL;ACE: The improved accuracy lasts from ##$min;## up to a maximum of ##$max;## seconds after dashing.",
+  "uk": "ОСНОВНИЙ: кожне вбивство під час прицілювання відновлює ##$stamina_percentage;## витривалості.$NL;Кожні ##$stamina;## очок витривалості, витрачені під час ривка, поповнюють ##$ammo;## запасу боєприпасів для одноразової зброї.$NL;ACE: покращена точність триває від ##$min;## до максимум ##$max;## секунд після лихий."
+ },
+ "745165a27451bf37": {
+  "en": "Window zoom",
+  "uk": "Масштаб вікна"
+ },
+ "74bfa992d1e76fb4": {
+  "en": "Dash movement allows you to move using the off-hand thumb stick or the Y Button. A blue line and a blue circle denote your target. You need to have a clear, unobstructed path between your position and the target.$NL;$NL;To preview the dash, rest your thumb on the thumbstick or the Y button.$NL;$NL;To trigger the dash, you can either press the thumbstick, push it forward, or press the Y button.$NL;$NL;To jump, use the same controls. When jumping is an option, the line and target will turn orange.$NL;$NL;You can only dash a certain distance, and you have to wait for the ability to regenerate before you can dash again.",
+  "uk": "Переміщення тире дозволяє пересуватися за допомогою джойстика або кнопки Y. Синя лінія та синє коло позначають вашу ціль. Між вашою позицією та ціллю має бути вільний безперешкодний шлях.$NL;$NL;Щоб переглянути ривок, покладіть великий палець на джойстик або кнопку Y.$NL;$NL;Щоб активувати ривок, ви можете натиснути джойстик, штовхнути його вперед або натиснути кнопку Y.$NL;$NL;Щоб стрибнути, використовуйте ті самі елементи керування. Якщо стрибок доступний, лінія та ціль стануть помаранчевими.$NL;$NL;Ви можете пробігти лише певну відстань, і вам потрібно зачекати, поки здатність відновиться, перш ніж ви зможете кинутися знову."
+ },
+ "75731e60267e8c6d": {
+  "en": "do it",
+  "uk": "зробити це"
+ },
+ "75e8e0939e8a5f84": {
+  "en": "Escape!",
+  "uk": "Втеча!"
+ },
+ "7661b70f7a39722e": {
+  "en": "Before proceeding you need to calibrate your height. Stand up straight and press \"calibrate height\".",
+  "uk": "Перш ніж продовжити, потрібно відкалібрувати свій зріст. Встаньте прямо і натисніть «калібрувати висоту»."
+ },
+ "77d8a27e8e8cc0d4": {
+  "en": "Calibrate",
+  "uk": "Відкалібрувати"
+ },
+ "7828987d5f3ba21b": {
+  "en": "Civilians",
+  "uk": "цивільне населення"
+ },
+ "7831c65adbeed461": {
+  "en": "Off",
+  "uk": "Вимкнено"
+ },
+ "7a2fe5b138d50b2a": {
+  "en": "Move to drive",
+  "uk": "Рухайтеся до приводу"
+ },
+ "7a4e57e1ca9fdf6f": {
+  "en": "Automatic dash allows you to hold down on the off-hand track pad to initiate a new dash as soon as your dash ability has refilled.",
+  "uk": "Автоматичний ривок дозволяє вам, утримуючи трекпад, щоб розпочати новий ривок, щойно ваша здатність ривка буде поповнена."
+ },
+ "7a6fbda5a9d0b164": {
+  "en": "Collision teleport will automatically push you away if you collide with a solid object.",
+  "uk": "Телепорт зіткнення автоматично відштовхне вас, якщо ви зіткнетеся з твердим предметом."
+ },
+ "7b02ba703b53f195": {
+  "en": "Arm length",
+  "uk": "Довжина руки"
+ },
+ "7c02ec466169fe95": {
+  "en": "Collision teleport",
+  "uk": "Телепорт зіткнення"
+ },
+ "7e71ce3afa90d194": {
+  "en": "ACE: After dashing you will get ##$min;## up to a maximum of ##$max;## reload speed increase.",
+  "uk": "ACE: після ривка ви отримаєте ##$min;## до максимального збільшення швидкості перезавантаження на ##$max;##."
+ },
+ "7f134a39ff728e04": {
+  "en": "The tablet is a touch sensitive device on your arm, that tracks team mates, objectives, and pickups.$NL;$NL;You can interact with the tablet by swiping left or right with your finger across the tablet screen.",
+  "uk": "Планшет – це сенсорний пристрій на вашій руці, який відстежує товаришів по команді, цілі та підхоплення.$NL;$NL;Ви можете взаємодіяти з планшетом, проводячи пальцем ліворуч або праворуч по екрану планшета."
+ },
+ "7f5c0f43db130aa8": {
+  "en": "Dash + Direct settings",
+  "uk": "Налаштування Dash + Direct"
+ },
+ "7fbbd8ed19daac6b": {
+  "en": "BASIC: After dashing the player kills have a ##$chance;## chance to fear enemies within ##$distance;## meters of the player for ##$min;## up to a maximum of ##$max;## seconds depending on the amount of stamina consumed by the jump.",
+  "uk": "ОСНОВНИЙ: після стрімкого вбивства гравець має ##$chance;## шанс побоюватися ворогів у радіусі ##$distance;## метрів від гравця протягом ##$min;## максимум до ##$max;## секунд залежно від кількості витривалості, витраченої під час стрибка."
+ },
+ "804aa5632e44ec5a": {
+  "en": "Press $BTN_INTERACT; to choose Assault US",
+  "uk": "Натисніть $BTN_INTERACT;, щоб вибрати Assault US"
+ },
+ "81481350fc16f561": {
+  "en": "Shoulder width",
+  "uk": "Ширина плечей"
+ },
+ "820b5bbc0de76686": {
+  "en": "Arm animation",
+  "uk": "Рука анімація"
+ },
+ "83c7e41d03f25958": {
+  "en": "Escape available",
+  "uk": "Доступна втеча"
+ },
+ "84b909a608dd7e8d": {
+  "en": "Collision fadeout: Stepped",
+  "uk": "Згасання зіткнення: ступінчасте"
+ },
+ "850eba444da35948": {
+  "en": "Press $BTN_INTERACT; to choose Shotgun",
+  "uk": "Натисніть $BTN_INTERACT;, щоб вибрати дробовик"
+ },
+ "85ee4c46e6778cbc": {
+  "en": "Control the thumb stick sensitivity needed in order to activate dash or dash + direct movement.",
+  "uk": "Контролюйте чутливість джойстика, необхідного для активації тире або тире + прямий рух."
+ },
+ "86d86669bfc12013": {
+  "en": "Drill into the vault",
+  "uk": "Просвердлити склепіння"
+ },
+ "8770e30033c4c5f8": {
+  "en": "Adaptively scale quality in order to stay above recommended frame rate",
+  "uk": "Адаптивно масштабуйте якість, щоб залишатися вище рекомендованої частоти кадрів"
+ },
+ "89e4c48b5a8128b1": {
+  "en": "Kills",
+  "uk": "Вбиває"
+ },
+ "89f56bda329f0a65": {
+  "en": "Aced version",
+  "uk": "Версія Aced"
+ },
+ "8db63936938575bf": {
+  "en": "",
+  "uk": ""
+ },
+ "8e17a384d7032df0": {
+  "en": "Shoulder width",
+  "uk": "Ширина плечей"
+ },
+ "8f1fe5c80e651cf8": {
+  "en": "Shoulder to head",
+  "uk": "Плече до голови"
+ },
+ "8f8368b0a99285d2": {
+  "en": "Interface",
+  "uk": "Інтерфейс"
+ },
+ "927f5bb28f45f7e0": {
+  "en": "Collision fadeout turns the screen black when you collide with a solid object.$NL;$NL;Instant fadeout means that the fadeout will be immediate.",
+  "uk": "Згасання при зіткненні робить екран чорним під час зіткнення з твердим об’єктом.$NL;$NL;Миттєве згасання означає, що згасання буде миттєвим."
+ },
+ "93f32431aa06bbd2": {
+  "en": "Keep items in hand",
+  "uk": "Тримайте речі в руках"
+ },
+ "944c0e081f96836c": {
+  "en": "This heist is currently not available in VR.",
+  "uk": "Це пограбування наразі недоступне у VR."
+ },
+ "95c3b28f2dd4c9aa": {
+  "en": "Player height is used to set the default height of the UI belt, and to help decide when a player is crouching.$NL;$NL;To calibrate the player height, stand up straight, and press \"calibrate\".",
+  "uk": "Висота гравця використовується для встановлення стандартної висоти пояса інтерфейсу користувача та для визначення того, коли гравець присідає.$NL;$NL;Щоб відкалібрувати зріст гравця, встаньте прямо та натисніть «калібрувати»."
+ },
+ "9684b86fd8cd1e0a": {
+  "en": "Enable or disable dashing in the deadzone.",
+  "uk": "Увімкніть або вимкніть штрихи в мертвій зоні."
+ },
+ "96e7d2a73d5304ee": {
+  "en": "Comfort camera",
+  "uk": "Комфортна камера"
+ },
+ "994ae2da81a4594f": {
+  "en": "Calibrate",
+  "uk": "Відкалібрувати"
+ },
+ "9a322e10a5bf792d": {
+  "en": "Drag and release to set",
+  "uk": "Перетягніть і відпустіть, щоб встановити"
+ },
+ "9aee21563c7d69b0": {
+  "en": "Belt snapping angle",
+  "uk": "Кут замикання ременя"
+ },
+ "9d803db57855bbfb": {
+  "en": "do it",
+  "uk": "зробити це"
+ },
+ "a0be57598405ee98": {
+  "en": "Reset layout",
+  "uk": "Скинути макет"
+ },
+ "a153af6881df5d39": {
+  "en": "You can select if you want to play with automatic or manual reloads.$NL;$NL;Auto reload will automatically reload your weapons when they are empty (if you have any ammunition left). Press the grip buttons on your weapon hand to initiate a reload.$NL;$NL;If you select manual reloads, you have to manually eject the empty magazine from your weapon by pressing the grip button on your weapon hand, then either grab a new magazine from the reload box in your UI belt and place it in your gun, or move your empty weapon into the magazine box.",
+  "uk": "Ви можете вибрати, чи бажаєте ви грати з автоматичним чи ручним перезарядженням.$NL;$NL;Автоматичне перезарядження автоматично перезаряджатиме вашу зброю, коли вона порожня (якщо у вас залишилися боєприпаси). Натисніть кнопки рукоятки на руці зброї, щоб розпочати перезарядження.$NL;$NL;Якщо ви вибрали перезарядження вручну, вам потрібно вручну витягти порожній магазин зі зброї, натиснувши кнопку рукоятки на руці зброї, а потім або взяти новий магазин із коробки для перезарядки на поясі свого інтерфейсу користувача та помістити його в пістолет, або перемістити порожню зброю в коробку для магазину."
+ },
+ "a248ba71cbf60cc7": {
+  "en": "Short",
+  "uk": "Короткий"
+ },
+ "a2d8a80ce71ce9e3": {
+  "en": "Dash settings",
+  "uk": "Налаштування тире"
+ },
+ "a3413ec96f09889f": {
+  "en": "Enable procedural arm animations. This setting enables other players to see your arm movements.",
+  "uk": "Увімкнути процедурну анімацію руки. Цей параметр дозволяє іншим гравцям бачити ваші рухи рук."
+ },
+ "a496b8540ea37d1d": {
+  "en": "Bag Loot",
+  "uk": "Сумка Лут"
+ },
+ "a8e522eb05ca2eed": {
+  "en": "Shotgun",
+  "uk": "Дробовик"
+ },
+ "a959e4bd8926e84a": {
+  "en": "Shoulder width",
+  "uk": "Ширина плечей"
+ },
+ "ac35cf6b812299f4": {
+  "en": "Movement type",
+  "uk": "Тип руху"
+ },
+ "ac53f2075252d545": {
+  "en": "Enter the bank",
+  "uk": "Увійти в банк"
+ },
+ "ae92b9095c707e1b": {
+  "en": "Arm length",
+  "uk": "Довжина руки"
+ },
+ "aed318d85de506af": {
+  "en": "Grip to drive",
+  "uk": "Зчеплення для водіння"
+ },
+ "b2a17ff3c0412859": {
+  "en": "Melee",
+  "uk": "Рукопашний бій"
+ },
+ "b3c40a59f831a628": {
+  "en": "Dash in deadzone",
+  "uk": "Тире в мертвій зоні"
+ },
+ "b3e715deb718ae9d": {
+  "en": "2. Extend your arms sideways, forming a T-POSE.",
+  "uk": "2. Витягніть руки в сторони, утворюючи Т-ПОЗУ."
+ },
+ "b3e7eebb36661bda": {
+  "en": "Deadzone size",
+  "uk": "Розмір мертвої зони"
+ },
+ "b629ae401ba5454d": {
+  "en": "Invalid position",
+  "uk": "Недійсна позиція"
+ },
+ "b6ce0e50415fe442": {
+  "en": "Reload",
+  "uk": "Перезавантажити"
+ },
+ "b77ebbb3599f9bd5": {
+  "en": "Procedural arm animation",
+  "uk": "Анімація процедурної руки"
+ },
+ "b8a6221314a13d07": {
+  "en": "Fast",
+  "uk": "швидко"
+ },
+ "b911f53ac67d4e85": {
+  "en": "Deaths",
+  "uk": "Смерті"
+ },
+ "bcc1d5c8d63912b6": {
+  "en": "Deadzone size",
+  "uk": "Розмір мертвої зони"
+ },
+ "bd9d95fe163a0fa0": {
+  "en": "Toggle gadget",
+  "uk": "Перемкнути гаджет"
+ },
+ "be4172ff8223f15a": {
+  "en": "Accuracy",
+  "uk": "Точність"
+ },
+ "bf6005f3c4f30d42": {
+  "en": "Use throwable",
+  "uk": "Використовуйте метальні"
+ },
+ "c0345cd9e0b726dc": {
+  "en": "Deaths",
+  "uk": "Смерті"
+ },
+ "c04385f21a9d5ddf": {
+  "en": "Choosing hand",
+  "uk": "Вибір руки"
+ },
+ "c1f50f2c40327ddd": {
+  "en": "Not available in VR",
+  "uk": "Недоступно у VR"
+ },
+ "c63b0ef633f89903": {
+  "en": "Basic version",
+  "uk": "Базова версія"
+ },
+ "c740adda9fe15c80": {
+  "en": "1. Raise your arms towards the ceiling.",
+  "uk": "1. Підніміть руки до стелі."
+ },
+ "c7add67f71eedf91": {
+  "en": "Collision fadeout: Smooth",
+  "uk": "Згасання зіткнення: плавне"
+ },
+ "c92ddcbb3f098389": {
+  "en": "Guns, bags, and equipment are stored in the UI belt. You can reposition and resize this to fit your preferred playstyle.$NL;$NL;To edit the UI belt layout, press \"edit layout\". Reposition elements by pressing the grip button on a box. Resize elements by gripping with both hands.$NL;$NL;Not all UI elements will always be visible: \"reload\" requires manual reloads, and \"deployable II\" requires the skill \"Jack of all trades\".",
+  "uk": "Зброя, сумки та спорядження зберігаються на поясі UI. Ви можете змінювати розташування та розмір відповідно до свого бажаного стилю гри.$NL;$NL;Щоб відредагувати макет пояса інтерфейсу користувача, натисніть «редагувати макет». Змініть розташування елементів, натиснувши кнопку ручки на коробці. Змінюйте розмір елементів, тримаючи їх обома руками.$NL;$NL;Не всі елементи інтерфейсу завжди будуть видимі: для перезавантаження потрібно перезавантажувати вручну, а для розгортання II потрібен навик «Майстер на всі руки»."
+ },
+ "cadf8cf0095933c9": {
+  "en": "VR",
+  "uk": "VR"
+ },
+ "cb25f11456ace669": {
+  "en": "Automatic dash",
+  "uk": "Автоматична панель"
+ },
+ "cc3f4605fb90b365": {
+  "en": "Smooth",
+  "uk": "Гладкий"
+ },
+ "cd5ab6318d0e670b": {
+  "en": "Reloading",
+  "uk": "Перезавантаження"
+ },
+ "ce265a7d16e158f0": {
+  "en": "left",
+  "uk": "зліва"
+ },
+ "ce382f6a7e442696": {
+  "en": "Belt snap angle controls how far you can rotate your head before the UI belt realigns with your view.$NL;$NL; If you set it to zero, it is locked to your view. $NL;$NL;If you set it to 360, it becomes completely locked in place.",
+  "uk": "Кут замикання ременя визначає, наскільки ви можете повернути голову, перш ніж ремінь інтерфейсу користувача знову вирівняється з вашим оглядом.$NL;$NL; Якщо ви встановите його на нуль, він буде зафіксований для вашого огляду. $NL;$NL;Якщо ви встановите для нього значення 360, він повністю зафіксується на місці."
+ },
+ "ce3e3a41a4a286f0": {
+  "en": "Grip edges to resize",
+  "uk": "Тримайте краї, щоб змінити розмір"
+ },
+ "ce54c12e2eb8cc24": {
+  "en": "Grip to exit",
+  "uk": "Хватка для виходу"
+ },
+ "cfae29db10771da5": {
+  "en": "Use deployable",
+  "uk": "Використовуйте розгортання"
+ },
+ "d3249d074118afdb": {
+  "en": "Procedural arm animation",
+  "uk": "Анімація процедурної руки"
+ },
+ "d54423edac4adedb": {
+  "en": "Collision fadeout: Instant",
+  "uk": "Зникнення зіткнення: миттєво"
+ },
+ "d5fb75dcfe9c1761": {
+  "en": "Medium",
+  "uk": "Середній"
+ },
+ "d6f506e62c07209d": {
+  "en": "Your VR beta save is more recent than the last Steam save.$NL;$NL;Press YES if you want to load your VR beta save.",
+  "uk": "Ваше бета-збереження VR є новішим, ніж останнє збереження в Steam.$NL;$NL;Натисніть YES, якщо ви хочете завантажити бета-збереження VR."
+ },
+ "d802b6ccfa57aebb": {
+  "en": "Calibrate",
+  "uk": "Відкалібрувати"
+ },
+ "da1f04ade0e98478": {
+  "en": "Dash",
+  "uk": "Тире"
+ },
+ "dc9782d295db9737": {
+  "en": "Dashzone size",
+  "uk": "Розмір Dashzone"
+ },
+ "dce9f01d5b70ff05": {
+  "en": "Deployable II",
+  "uk": "Розгортається II"
+ },
+ "dd7c751e169e1124": {
+  "en": "Switch firemode",
+  "uk": "Переключити режим вогню"
+ },
+ "debe3cf6c718d509": {
+  "en": "Gameplay",
+  "uk": "Геймплей"
+ },
+ "deffcea79037b557": {
+  "en": "Collision fadeout turns the screen black when you collide with a solid object.$NL;$NL;Smooth fadeout means that the fadeout will start as you get close to colliding, and turn darker the closer you get.",
+  "uk": "Згасання під час зіткнення робить екран чорним під час зіткнення з твердим об’єктом.$NL;$NL;Плавне згасання означає, що згасання почнеться, коли ви наближаєтеся до місця зіткнення, і стане темнішим, чим ближче ви наближаєтеся."
+ },
+ "df188fe86220a2af": {
+  "en": "Grip toggle changes any interaction that requires you to hold the grip buttons, so that you only need to press it once, instead of pressing continuously.$NL;$NL;Your grip will remain on until you press again, or move your hand too far from the interaction point.",
+  "uk": "Перемикач ручки змінює будь-яку взаємодію, яка вимагає утримання кнопок рукоятки, тож вам потрібно натиснути її лише один раз, а не натискати безперервно.$NL;$NL;Ваша рукоятка залишатиметься ввімкненою, доки ви не натиснете знову або не перемістите руку надто далеко від точки взаємодії."
+ },
+ "e169ee9437abaf0b": {
+  "en": "Tablet hand",
+  "uk": "Таблетка рука"
+ },
+ "e1a3b6241cc5d32c": {
+  "en": "BASIC: Every ##$stamina;## points of stamina consumed by dashing will refill ##$ammo;## of their ammo pool to automatic weapons.",
+  "uk": "ОСНОВНИЙ: кожні ##$stamina;## балів витривалості, витрачених під час стрімкого стрибка, поповнюватимуть ##$ammo;## запасу боєприпасів до автоматичної зброї."
+ },
+ "e2e0ede770d7d786": {
+  "en": "Press $BTN_INTERACT; to choose Sharpshooter",
+  "uk": "Натисніть $BTN_INTERACT;, щоб вибрати Sharpshooter"
+ },
+ "e3c9957575f9daf0": {
+  "en": "Procedural arm animation is now available in third person! This allows other players to see your arm gestures. Use the menu on the left side to enable and calibrate the animation system!",
+  "uk": "Процедурна анімація руки тепер доступна від третьої особи! Це дозволяє іншим гравцям бачити ваші жести руками. Використовуйте меню зліва, щоб увімкнути та відкалібрувати систему анімації!"
+ },
+ "e44dd86ea729df58": {
+  "en": "Stepped",
+  "uk": "Ступінчастий"
+ },
+ "e4ce1efa1e6d058e": {
+  "en": "Twist to drive",
+  "uk": "Скрутіть, щоб водити"
+ },
+ "e76101a83e4d5294": {
+  "en": "The dash effect is now from ##$min;## up to a maximum of ##$max;##.",
+  "uk": "Ефект тире тепер становить від ##$min;## до максимуму ##$max;##."
+ },
+ "e822b0b3a6cfd17c": {
+  "en": "Output window displays a lower field of view",
+  "uk": "Вихідне вікно відображає нижнє поле зору"
+ },
+ "e984af9383c2ba74": {
+  "en": "On",
+  "uk": "Увімкнено"
+ },
+ "eabb0990fc25dc58": {
+  "en": "Move the belt around and press Set Height to save",
+  "uk": "Перемістіть ремінь і натисніть «Установити висоту», щоб зберегти"
+ },
+ "ed266837b071f31e": {
+  "en": "Collision fadeout",
+  "uk": "Зникнення зіткнення"
+ },
+ "edc6dd408bd9ddfb": {
+  "en": "Hold $BTN_INTERACT; to choose the right hand",
+  "uk": "Утримуйте $BTN_INTERACT;, щоб вибрати праву руку"
+ },
+ "ef15445e6cb3e1c6": {
+  "en": "Skill",
+  "uk": "Майстерність"
+ },
+ "f169a7911c3dde61": {
+  "en": "Choosing left hand",
+  "uk": "Вибір лівої руки"
+ },
+ "f1f1c9ac12608d4c": {
+  "en": "Activate ability",
+  "uk": "Активувати здатність"
+ },
+ "f249de8578b0fb59": {
+  "en": "Enable procedural arm animations for VR players when available.",
+  "uk": "Увімкніть процедурну анімацію руки для гравців VR, якщо вона доступна."
+ },
+ "f2a239d40654c0e6": {
+  "en": "Back",
+  "uk": "Назад"
+ },
+ "f3c170640bb7426e": {
+  "en": "Auto reload",
+  "uk": "Автоматичне перезавантаження"
+ },
+ "f5cd41f012d7274b": {
+  "en": "Aim stabilisation",
+  "uk": "Стабілізація прицілу"
+ },
+ "f717b921a1f136c5": {
+  "en": "Dash + Direct movement allows you to dash but also directly control your movement by using the offhand thumb stick.$NL;$NL;To move, press the off-hand thumbstick in the desired direction.$NL;$NL;To dash, either press the thumbstick or the Y button.$NL;$NL;To jump, use the same controls. When jumping is an option, the line and target circle will turn orange.",
+  "uk": "Переміщення Dash + Direct дозволяє стрибати, а також безпосередньо контролювати свій рух за допомогою джойстика для великого пальця.$NL;$NL;Щоб рухатися, натисніть джойстик для великого пальця в потрібному напрямку.$NL;$NL;Щоб кинутися, натисніть джойстик або кнопку Y.$NL;$NL;Щоб стрибнути, використовуйте ті самі елементи керування. Якщо стрибок є опцією, лінія та цільове коло стануть помаранчевими."
+ },
+ "f873d375ae3f705b": {
+  "en": "The comfort camera is designed to help combat motion sickness when using a zipline or parachuting. If active, the comfort camera will temporarily move you to the pause menu scene.",
+  "uk": "Комфортна камера розроблена, щоб допомогти впоратися з хворобою руху під час катання на зиплайні або стрибків з парашутом. Якщо активна, комфортна камера тимчасово перемістить вас до сцени меню паузи."
+ },
+ "f8ddb4d60d14cece": {
+  "en": "Long",
+  "uk": "довгий"
+ },
+ "f8e60505595f4cb1": {
+  "en": "Weapon",
+  "uk": "Зброя"
+ },
+ "f9212e22ec01104d": {
+  "en": "Adaptive Quality",
+  "uk": "Адаптивна якість"
+ },
+ "fa8c284af8750cca": {
+  "en": "do it",
+  "uk": "зробити це"
+ },
+ "fab288ba6b3d799d": {
+  "en": "Move to steer",
+  "uk": "Рухатися, щоб керувати"
+ },
+ "fab388fac9ae11af": {
+  "en": "Dash movement allows you to move using the off-hand track pad. A blue line and a blue circle denote your target. You need to have a clear, unobstructed path between your position and the target.$NL;$NL;To dash, touch the off-hand track pad to preview your movement, then press the track pad to confirm.$NL;$NL;To jump, use the same controls. When jumping is an option, the line and target circle will turn orange.$NL;$NL;You can only dash a certain distance, and you have to wait for the ability to regenerate before you can dash again.",
+  "uk": "Переміщення тире дозволяє пересуватися за допомогою трекпада поза рукою. Синя лінія та синє коло позначають вашу ціль. Між вашою позицією та ціллю має бути вільний безперешкодний шлях.$NL;$NL;Щоб стрибнути, торкніться трекпада поза рукою, щоб переглянути свій рух, а потім натисніть трекпад, щоб підтвердити.$NL;$NL;Щоб стрибнути, використовуйте ті самі елементи керування. Якщо стрибок доступний, лінія та цільове коло стануть помаранчевими.$NL;$NL;Ви можете пробігти лише певну відстань, і вам потрібно зачекати, доки здатність відновиться, перш ніж ви зможете кинутися знову."
+ },
+ "fca7628b2301412d": {
+  "en": "Shoulder to head",
+  "uk": "Плече до голови"
+ },
+ "fe22292a6b4ab7e0": {
+  "en": "Rotate player angle",
+  "uk": "Поверніть кут гравця"
+ },
+ "fecc66201e8a6002": {
+  "en": "After dashing the player will heal from ##$min;## up to a maximum of ##$max;## health depending on the amount of stamina consumed. Can only heal a maximum of ##$amount;## health every ##$time;## seconds.",
+  "uk": "Після ривка гравець відновить здоров’я від ##$min;## до максимум ##$max;## залежно від кількості витраченої витривалості. Може зцілювати щонайбільше ##$amount;## здоров’я кожні ##$time;## секунд."
+ }
+}

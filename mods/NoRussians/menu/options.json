@@ -1,0 +1,89 @@
+{
+	"menu_id": "norussians_options",
+	"parent_menu_id": "blt_options",
+	"title": "nr_menu_title",
+	"description": "nr_menu_desc",
+	"back_callback": "norussians_save",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "highlight_lobbies",
+			"title": "nr_opt_highlight_lobbies",
+			"description": "nr_opt_highlight_lobbies_desc",
+			"callback": "norussians_toggle",
+			"value": "highlight_lobbies"
+		},
+		{
+			"type": "toggle",
+			"id": "highlight_ukrainians",
+			"title": "nr_opt_highlight_ukrainians",
+			"description": "nr_opt_highlight_ukrainians_desc",
+			"callback": "norussians_toggle",
+			"value": "highlight_ukrainians"
+		},
+		{
+			"type": "toggle",
+			"id": "warn_on_join",
+			"title": "nr_opt_warn_on_join",
+			"description": "nr_opt_warn_on_join_desc",
+			"callback": "norussians_toggle",
+			"value": "warn_on_join"
+		},
+		{
+			"type": "toggle",
+			"id": "hide_lobbies",
+			"title": "nr_opt_hide_lobbies",
+			"description": "nr_opt_hide_lobbies_desc",
+			"callback": "norussians_toggle",
+			"value": "hide_lobbies"
+		},
+		{
+			"type": "toggle",
+			"id": "highlight_players",
+			"title": "nr_opt_highlight_players",
+			"description": "nr_opt_highlight_players_desc",
+			"callback": "norussians_toggle",
+			"value": "highlight_players"
+		},
+		{
+			"type": "toggle",
+			"id": "announce_players",
+			"title": "nr_opt_announce_players",
+			"description": "nr_opt_announce_players_desc",
+			"callback": "norussians_toggle",
+			"value": "announce_players"
+		},
+		{
+			"type": "toggle",
+			"id": "kick_players",
+			"title": "nr_opt_kick_players",
+			"description": "nr_opt_kick_players_desc",
+			"callback": "norussians_toggle",
+			"value": "kick_players"
+		},
+		{
+			"type": "toggle",
+			"id": "show_likely",
+			"title": "nr_opt_show_likely",
+			"description": "nr_opt_show_likely_desc",
+			"callback": "norussians_toggle",
+			"value": "show_likely"
+		},
+		{
+			"type": "toggle",
+			"id": "act_on_likely",
+			"title": "nr_opt_act_on_likely",
+			"description": "nr_opt_act_on_likely_desc",
+			"callback": "norussians_toggle",
+			"value": "act_on_likely"
+		},
+		{
+			"type": "toggle",
+			"id": "name_guess",
+			"title": "nr_opt_name_guess",
+			"description": "nr_opt_name_guess_desc",
+			"callback": "norussians_toggle",
+			"value": "name_guess"
+		}
+	]
+}

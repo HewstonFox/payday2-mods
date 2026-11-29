@@ -1,0 +1,386 @@
+{
+ "0448e12558588101": {
+  "en": "This is an Infamy Reward",
+  "uk": "Це нагорода за лиху славу"
+ },
+ "07260afb71fcd16a": {
+  "en": "Becoming Infamous will cost $200,000,000 which will be deducted from your offshore account. If you proceed, your reputation level will be reset to level 0. All your skills and unspent skill points will be removed, and all your spending cash will be burned. The cash on your offshore account however will remain.$NL;$NL;You will start over with no skills and your spending cash will be reset. This is not reversible, and you CAN NOT get back what you sacrifice.$NL;$NL;You get to keep all your guns, mods, masks, patterns and materials. You will also gain one rank of Infamy and one Infamy point to spend in the Infamy tree.",
+  "uk": "Здобуття лихої слави коштуватиме $200,000,000, що буде знято з вашого закордонного рахунку. Якщо ви продовжите, ваш рівень репутації буде скинуто до рівня 0. Всі ваші навички та невитрачені очки навичок будуть видалені, а всі наявні кошти будуть знищені. Кошти на вашому закордонному рахунку однак залишаться.$NL;$NL;Ви почнете з нуля без навичок і ваші наявні кошти будуть скинуті. Це не є оборотним і ви НЕ МОЖЕТЕ повернути те, чим жертвуєте.$NL;$NL;Ви збережете всі ваші знаряддя, модифікації, маски, шаблони та матеріали. Ви також отримаєте один рівень Лихої слави та одне очко Лихої слави для витрачання у дереві Лихої слави."
+ },
+ "0ab894a25587c10a": {
+  "en": "Reach this rank of Infamy to unlock something special!",
+  "uk": "Досягніть цього рангу лихої слави, щоб розблокувати щось особливе!"
+ },
+ "0c25e9e66bfe9c28": {
+  "en": "$BTN_Y; Go Infamous with infamy pool",
+  "uk": "$BTN_Y; Здобути лиху славу з пулом лихої слави"
+ },
+ "0f8f07edbfe8b4eb": {
+  "en": "You need $cash; from your offshore account to become infamous.",
+  "uk": "Вам потрібно $cash; з вашого закордонного рахунку, щоб здобути лиху славу."
+ },
+ "128173f46145a10e": {
+  "en": "Infamy Rank $rank;",
+  "uk": "Рівень лихої слави $rank;"
+ },
+ "1a967452b7c80944": {
+  "en": "Buy an ammo bag dead drop",
+  "uk": "Придбайте тайник із сумкою з боєприпасами"
+ },
+ "1bd890e75210585d": {
+  "en": "Ammo Bag",
+  "uk": "Сумка з боєприпасами"
+ },
+ "1cd2bb10b9b9d99e": {
+  "en": "Infamy Leather Outfit",
+  "uk": "Лихославний одяг з шкіри"
+ },
+ "1d12d2f3edd2417c": {
+  "en": "Infamy card roman numerals",
+  "uk": "Римські цифри карти Лихої слави"
+ },
+ "1ebd6a9d762122ba": {
+  "en": "Safe House Raid",
+  "uk": "Рейд на схованку"
+ },
+ "210d06e5755a385d": {
+  "en": "Safe House Raid",
+  "uk": "Рейд на схованку"
+ },
+ "2dfed5c4df67bc83": {
+  "en": "Upgradable Safe House",
+  "uk": "Схованка, яку можна покращити"
+ },
+ "2f716286ae3be156": {
+  "en": "This tier of the Infamy tree is currently locked. It will be updated continuously during the lifetime of PAYDAY 2.",
+  "uk": "Цей рівень дерева лихої слави наразі заблоковано. Він буде оновлюватися безперервно протягом життєвого циклу PAYDAY 2."
+ },
+ "3313e2d8c62f5585": {
+  "en": "Current Infamy: $infamy;",
+  "uk": "Поточна лиха слава: $infamy;"
+ },
+ "34335cd96de21987": {
+  "en": "The Infamy update is the first late-game update to PAYDAY 2. It allows players to explore the new Infamy tree and gain rewards such as skill tree bonuses along with masks, materials and patterns.$NL;$NL;Becoming Infamous is for the players that dare to go beyond level 100 and give up everything to become the most wanted criminals on Crime.net. Law enforcers will flee in horror when they see you and friends will jealously watch as you climb the ladder of crime in order to unlock awesome new loot.",
+  "uk": "Оновлення ''Лиха слава'' є першим пізньогеймним оновленням PAYDAY 2. Воно дозволяє гравцям дослідити нове дерево Лихої слави і отримати винагороди, такі як бонуси до дерева навичок, маски, матеріали і візерунки.$NL;$NL;Стати відомим - це доля гравців, які наважуються перейти за межі рівня 100 і відмовитися від усього, щоб стати найбільш розшукуваними кримінальними злочинцями на Crime.net. Правоохоронці будуть тікати в жаху, коли побачать вас, а друзі будуть заздро спостерігати, як ви піднімаєтеся по сходах злочинності, щоб розблокувати нову круту здобич."
+ },
+ "3435ee06bd22c4a2": {
+  "en": "An insider plants an ammo bag at the desired location. The whole team can use this asset.",
+  "uk": "Інсайдер залишає сумку з боєприпасами в потрібному місці. Нею може користуватися вся команда."
+ },
+ "35ae76cd586d27bc": {
+  "en": "A new weapon, Coins, and a the \"Friends in Close-Quarters\" trophy in the safe house.",
+  "uk": "Нова зброя, Континентальні Монети, та трофей ''Друзі у ближньому бою'' у Схованці."
+ },
+ "3aff5266d6c4b216": {
+  "en": "Congratulations! You have reached Infamy rank $infamy_rank;!",
+  "uk": "Вітаємо! Ви досягли рівня лихої слави $infamy_rank;!"
+ },
+ "4752308ba700bca3": {
+  "en": "BASIC: ##$basic;##$NL;You can now place ##$multibasic;## ammo bags instead of just one. $NL;$NL;ACE: ##$pro;##$NL;Each ammo bag now contains ##$multipro;## more ammunition.",
+  "uk": "ОСНОВИ: ##$basic;##$NL;Тепер ви можете розмістити ##$multibasic;## сумки з боєприпасами замість однієї.$NL;$NL;ПРОСУНУТИЙ: ##$pro;##$NL;Кожна сумка з боєприпасами тепер містить ##$multipro;## більше боєприпасів."
+ },
+ "48ff5332d347ec9f": {
+  "en": "If you proceed, your reputation level will be reset to level 0. All your skills and unspent skill points will be removed.$NL;$NL;You will start over with no skills. This is not reversible, and you CAN NOT get back what you sacrifice.$NL;$NL;You get to keep all your guns, mods, masks, patterns and materials. You will also gain one rank of Infamy and one Infamy point to spend in the Infamy tree.",
+  "uk": "Якщо ви продовжите, ваш рівень репутації буде скинуто до рівня 0. Всі ваші навички та невитрачені очки навичок будуть видалені.$NL;$NL;Ви почнете з нуля без навичок. Це не є оборотним і ви НЕ МОЖЕТЕ повернути те, чим жертвуєте.$NL;$NL;Ви збережете всі ваші знаряддя, модифікації, маски, шаблони та матеріали. Ви також отримаєте один рівень Лихої слави та одне очко Лихої слави для витрачання у дереві Лихої слави."
+ },
+ "50f67fdf200c0209": {
+  "en": "Infamy rank roman numerals",
+  "uk": "Римські цифри рангу Лихої слави"
+ },
+ "51bca7ed3e22d0a0": {
+  "en": "Doctor Bag",
+  "uk": "Медична сумка"
+ },
+ "52241b81693c5f46": {
+  "en": "Protect the safe house from the assault wave.",
+  "uk": "Захистіть схованку від хвилі штурму."
+ },
+ "52639201fb155bf0": {
+  "en": "Successfully defend the safe house in the Safe House Raid job 3 times. To complete this challenge, you have to have played the heist from start to end.",
+  "uk": "Успішно захистіть схованку у пограбуванні Safe House Raid 3 рази. Щоб виконати це завдання, ви маєте пройти пограбування від початку до кінця."
+ },
+ "52bd44ae7c92ead5": {
+  "en": "$BTN_X; Go Infamous",
+  "uk": "$BTN_X; Здобути лиху славу"
+ },
+ "5620b0359bac1e4e": {
+  "en": "An infamous weapon color to put on your guns. Only the most experienced heisters can wield such spectacular hardware.",
+  "uk": "Лихославний колір зброї для накладання на ваші гармати. Тільки найбільш досвідчені гравці можуть володіти таким вражаючим обладнанням."
+ },
+ "5667017bc8f03791": {
+  "en": "Infamous",
+  "uk": "Лихославний"
+ },
+ "5bd3a267ac17ffe1": {
+  "en": "A Crime Spree is an endless series of randomly selected heists, executed in succession. With each heist you complete, your Rank and Reward will increase! Each 20th or 26th rank you will need to choose a modifier and each 50th rank there is an increase to enemy health and damage, that will make the next heists harder to complete.$NL;$NL;Heisters need to be at least level 60 or Infamy 1 and be able to pay the Coin fee to go on a Crime Spree.$NL;$NL;##If you invite your crew, make sure they started their own Crime Spree before joining in order to gain Ranks and Rewards as well.##",
+  "uk": "Кримінальний марафон — це нескінченна серія випадково вибраних пограбувань, виконаних послідовно. З кожним завершеним пограбуванням ваш Ранг і винагорода зростатимуть! Кожний 20-й або 26-й ранг вимагатиме вибору модифікатора, а кожний 50-й ранг збільшить здоров'я та ушкодження ворогів, що ускладнить виконання наступних пограбувань.$NL;$NL;Гейстери повинні бути принаймні 60-го рівня або мати рівень лихої слави 1 і сплатити комісію за Континентальну монету, щоб взяти участь у Кримінальному марафоні.$NL;$NL;##Якщо ви запросите свою команду, переконайтеся, що вони розпочали свій власний Кримінальний марафон перед приєднанням, щоб отримати Ранги та винагороди.##"
+ },
+ "5ca734f39f247e01": {
+  "en": "In the Safe House",
+  "uk": "У Схованці"
+ },
+ "5de331474d77c090": {
+  "en": "Buy a thermite can dead drop",
+  "uk": "Придбайте тайник із каністрою терміту"
+ },
+ "5de93ec5e281f648": {
+  "en": "Your safe house is being raided by the police!$NL;Upgrades are locked until the assault is repelled!",
+  "uk": "Ваша схованка піддається нападу поліції!$NL;Модернізації заблоковані, поки атака не буде відбита!"
+ },
+ "603e8db1b244812c": {
+  "en": "Become infamous and spend your Infamy Points to get rewards.",
+  "uk": "Здобудьте лиху славу і витрачайте свої очки лихої слави, щоб отримати нагороди."
+ },
+ "65ca90637aed5a99": {
+  "en": "You must be level 100 to collect Infamy Pool xp",
+  "uk": "Ви повинні бути 100 рівня, щоб збирати досвід пулу лихої слави"
+ },
+ "681f132a92ba4cdc": {
+  "en": "Becoming Infamous will cost $200,000,000. This will be deducted from your offshore account.",
+  "uk": "Здобуття лихої слави коштуватиме $200,000,000. Це буде знято з вашого закордонного рахунку."
+ },
+ "699e97873cca1400": {
+  "en": "Use roman numerals to display Infamy rank on Infamy card.",
+  "uk": "Використовувати римські цифри для відображення рангу Лихої слави на карті Лихої слави."
+ },
+ "6d319351d8764ab2": {
+  "en": "BASIC: ##$basic;##$NL;You can place ##$multibasic;## ammo bags instead of just one.$NL;$NL;ACE: ##$pro;##$NL;Each ammo bag contains additional ##$multipro;## ammo.",
+  "uk": "ОСНОВИ: ##$basic;##$NL;Ви можете розмістити ##$multibasic;## сумки з боєприпасами замість однієї.$NL;$NL;ПРОСУНУТИЙ: ##$pro;##$NL;Кожна сумка з боєприпасами містить додаткові ##$multipro;## боєприпаси."
+ },
+ "71185947c90b37a6": {
+  "en": "Visit your Safe House",
+  "uk": "Відвідайте свою Схованку"
+ },
+ "71cbdcac9ebf2fab": {
+  "en": "Coins, and the \"Hero's Companion\" trophy in the safe house.",
+  "uk": "Континентальні Монети та трофей ''Компаньйон героя'' у Схованці."
+ },
+ "79fba80651aa291e": {
+  "en": "An infamous glove to equip your character with, alongside any outfit. Only the most experienced heisters can wear such awesome gloves.",
+  "uk": "Лихославні рукавички для екіпіровки вашого персонажа, разом з будь-яким одягом. Тільки найбільш досвідчені гравці можуть носити такі класні рукавички."
+ },
+ "7bc22dac133a3685": {
+  "en": "Infamy Leather Outfit: Infamy White",
+  "uk": "Лихославний одяг з шкіри: лихославний жорсткий"
+ },
+ "7bd5bf24f9c49a54": {
+  "en": "From: Bain [bain@///REDACTED///]$NL;To: $player;$NL;Date: 2015-03-05 02:02 (GMT+1)$NL;Subject: Infamy 2.0!$NL;$NL;This is it, $player;, you can now rise to new Infamy ranks and gain additional Infamy points.$NL;$NL;Here is how it works:$NL;$NL;Just like before you spend your Infamy points to unlock experience bonuses, masks and patterns. What you need to keep an eye on is that after the five first Infamy boxes, some of the boxes only give experience gain increase and some give experience gain increase and a new special mask.$NL;$NL;Also, after Infamy rank 5, becoming infamous will not have any money requirement. Your initial investment is enough for you to rise in the criminal world only by successfully completing heists.$NL;$NL;Now get out there and make sure everyone will know about the Payday Gang!$NL;$NL;- Bain$NL; ",
+  "uk": "Від: Бейн [bain@///REDACTED///]$NL;До: $player;$NL;Дата: 2015-03-05 02:02 (GMT+1)$NL;Тема: Infamy 2.0!$NL;$NL;Ось і все, $player;, тепер ви можете піднятися на нові ранги Infamy і отримати додаткові очки Infamy.$NL;$NL;Ось як це працює:$NL;$NL;Як і раніше, ви витрачаєте очки Infamy, щоб розблокувати бонуси досвіду, маски і візерунки. Вам потрібно стежити за тим, що після перших п'яти скриньок Infamy деякі скриньки дають тільки збільшення досвіду, а деякі - збільшення досвіду і нову спеціальну маску.$NL;$NL;Також після рангу Infamy 5, щоб здобути лиху славу, більше не буде вимоги до грошей. Ваш початковий внесок буде достатньо, щоб піднятися в кримінальному світі, тільки успішно виконуючи пограбування.$NL;$NL;Тепер виходьте і зробіть так, щоб усі знали про банду PAYDAY!$NL;$NL;- Бейн$NL;"
+ },
+ "7e52bd84dc1871c0": {
+  "en": "You are trying to join a Crime Spree lobby. You need to be at least level $level_lock; or Infamy 1 to go on a Crime Spree.",
+  "uk": "Ви намагаєтесь приєднатися до лобі ''Кримінального спурту''. Вам потрібно бути принаймні рівня $level_lock; або мати рівень лихої слави 1, щоб взяти участь у ''Кримінальному спурті''."
+ },
+ "82c36f541f624d49": {
+  "en": "An infamous join stinger that can be selected to play when you join a game. Only the most experienced heisters can make such an epic entrance.",
+  "uk": "Лихославний сигнал приєднання, який можна вибрати для відтворення при приєднанні до гри. Тільки найбільш досвідчені гравці можуть зробити такий епічний вхід."
+ },
+ "844e3e65f6aff27e": {
+  "en": "This is your Safe House. It starts out a bit rough, but you can upgrade it if you have enough Coins. It's also the place where you display the various trophies that you collect during your criminal exploits.$NL;$NL;You earn Coins by doing heists, or by doing daily jobs for the various heisters.",
+  "uk": "Це ваша Схованка. Спочатку вона виглядає трохи грубо, але ви можете покращити її, якщо у вас достатньо Континентальних Монет. Це також місце, де ви демонструєте різні трофеї, які ви збираєте під час своїх кримінальних подвигів.$NL;$NL;Ви заробляєте Континентальні Монети, виконуючи пограбування або виконуючи щоденні завдання для різних грабіжників."
+ },
+ "9028e1d874ea550d": {
+  "en": "Infamy Leather Outfit: Infamy Dust",
+  "uk": "Лихославний одяг з шкіри: лихославний ковбой"
+ },
+ "9084d7982f29e0c7": {
+  "en": "Become infamous and increase your Infamy rank. Special rewards are available for Infamy rank 1 to 100.",
+  "uk": "Здобудьте лиху славу і збільште свій рівень лихої слави. Спеціальні нагороди доступні для рівня лихої слави від 1 до 100."
+ },
+ "90ff92a87a370e0d": {
+  "en": "An infamous outfit to equip your character with. Only the most experienced heisters can wear such a glorious ensemble.",
+  "uk": "Лихославний одяг для екіпіровки вашого персонажа. Тільки найбільш досвідчені гравці можуть носити такий чудовий ансамбль."
+ },
+ "915caee597203fbf": {
+  "en": "Current Infamy Pool: ",
+  "uk": "Поточний пул лихої слави:"
+ },
+ "91f54dfa287f2fdb": {
+  "en": "If you proceed, your reputation level will be reset to level 0. All your skills and unspent skill points will be removed. The cash on your offshore account however will remain.$NL;$NL;You will start over with no skills. This is not reversible, and you CAN NOT get back what you sacrifice.$NL;$NL;You get to keep all your guns, mods, masks, patterns and materials. You will also gain one rank of Infamy and one Infamy point to spend in the Infamy tree.",
+  "uk": "Якщо ви продовжите, ваш рівень репутації буде скинуто до рівня 0. Всі ваші навички та невитрачені очки навичок будуть видалені.$NL;$NL;Ви почнете з нуля без навичок. Це не є оборотним і ви НЕ МОЖЕТЕ повернути те, чим жертвуєте.$NL;$NL;Ви збережете всі ваші знаряддя, модифікації, маски, шаблони та матеріали. Ви також отримаєте один рівень Лихої слави та одне очко Лихої слави для витрачання у дереві Лихої слави."
+ },
+ "93bc7a53f4268e4f": {
+  "en": "More can be found as Infamy rewards",
+  "uk": "Більше можна знайти як нагороди за лиху славу"
+ },
+ "94df05a8ed40a1a6": {
+  "en": "Unlocks when you become Infamous",
+  "uk": "Розблоковується, коли ви здобуваєте лиху славу"
+ },
+ "959906264c2234ea": {
+  "en": "Infamy Reward",
+  "uk": "Нагорода за лиху славу"
+ },
+ "961371e44e109e57": {
+  "en": "$points; Infamy points available",
+  "uk": "$points; Очок лихої слави доступно"
+ },
+ "9b0603b33b2e294f": {
+  "en": "Becoming Infamous will cost $200,000,000 which will be deducted from your offshore account. If you proceed, your reputation level will be reset to level 0. Your first skill set will be reset, and all other skill sets will be suspended until you have enough points to use them again or you choose to reset them. All profiles will be assigned to use the reset skill set. If you have a weapon equipped that is level locked to 1 or higher it will be replaced with a weapon without a level lock. If no such weapon is available you will be given an AMCAR and/or a Chimano 88. Your profiles will keep assigned masks, outfits, and perk deck.$NL;$NL;This is irreversible, and you CAN NOT get back what you sacrifice.$NL;$NL;You get to keep all your guns, mods, masks, patterns and materials. You will keep any remaining cash in your offshore account. You will gain one rank of Infamy, if you are at Infamy rank 100 or below you will also get an Infamy reward.",
+  "uk": "Здобуття лихої слави коштуватиме $200,000,000, що буде знято з вашого закордонного рахунку. Якщо ви продовжите, ваш рівень репутації буде скинуто до рівня 0. Ваш перший набір навичок буде скинуто, а всі інші набори навичок будуть призупинені до тих пір, поки у вас не буде достатньо очок для їх використання або поки ви не вирішите скинути їх. Всі профілі будуть призначені для використання скинутого набору навичок. Якщо у вас є знаряддя, яке заблоковано на певному рівні, воно буде замінено на знаряддя без блокування рівня. Якщо такого знаряддя немає, вам буде видано AMCAR та/або Chimano 88. Ваші профілі збережуть призначені маски, спорядження та колоду.$NL;$NL;Це є незворотнім і ви НЕ МОЖЕТЕ повернути те, чим жертвуєте.$NL;$NL;Ви збережете всі ваші знаряддя, модифікації, маски, шаблони та матеріали. Ви збережете будь-які залишки коштів на вашому закордонному рахунку. Ви отримаєте один рівень Лихої слави, і якщо ви знаходитесь на рівні Лихої слави 100 або нижче, ви також отримаєте нагороду за Лиху славу."
+ },
+ "9b118bf1bf0d3fd9": {
+  "en": "Not enough xp in your Infamy Pool",
+  "uk": "Недостатньо досвіду в пулі лихої слави"
+ },
+ "9e9be8dd52d32342": {
+  "en": "As a new arrival to the criminal elite, the first order of business is for you to get gear and fanfare befitting someone of your status.$NL;$NL;BONUSES:$NL;Your infamous base drop rate is increased from ##$base_chance;## to ##$buffed_chance;##.$NL;Experience gained is increased by ##$xpboost;##.$NL;$NL;ITEMS:$NL;$NL;",
+  "uk": "Як новий прибулець до кримінальної еліти, першочерговим завданням є отримання обладнання та розголосу, гідного вашої стату.$NL;$NL;БОНУСИ:$NL;Базовий шанс випадання лихославного предмета збільшено з ##$base_chance;## до ##$buffed_chance;##.$NL;Здобутий досвід збільшено на ##$xpboost;##.$NL;$NL;ПРЕДМЕТ:$NL;$NL;"
+ },
+ "a31ee2f664e0ef9a": {
+  "en": "Defend the Safe House",
+  "uk": "Захистіть схованку"
+ },
+ "a3941f7cc6a67cc4": {
+  "en": "BASIC: ##$basic;##$NL;Ammo bags placed by you grant players the ability to shoot without depleting their ammunition for up to ##$multibasic;## seconds after interacting with it. The more ammo players replenish, the longer the duration of the effect.$NL;$NL;ACE: ##$pro;##$NL;Increases the base duration of the effect by up to ##$multipro2;## seconds.",
+  "uk": "ОСНОВИ: ##$basic;##$NL;Сумки з боєприпасами, розміщені вами, надають гравцям можливість стріляти без вичерпання боєприпасів протягом до ##$multibasic;## секунд після взаємодії з нею. Чим більше боєприпасів гравці поповнюють, тим довше триває ефект.$NL;$NL;ПРОСУНУТИЙ: ##$pro;##$NL;Збільшує базову тривалість ефекту до ##$multipro2;## секунд."
+ },
+ "a4028910459c56b4": {
+  "en": "Xp bonus from Infamy: $xpboost;%",
+  "uk": "Бонус досвіду від лихої слави: $xpboost;%"
+ },
+ "a85ded7acbcc2bdb": {
+  "en": "Dead Drop",
+  "uk": "Тайник"
+ },
+ "acda6fa29aa9fe65": {
+  "en": "Buy a gas can dead drop",
+  "uk": "Придбайте тайник із каністрою бензину"
+ },
+ "ad2679913978a1a7": {
+  "en": "Congratulations! You have become Infamous!",
+  "uk": "Вітаємо! Ви здобули лиху славу!"
+ },
+ "ad576c54c524a89e": {
+  "en": "The Infamy 2.0 update is the second late-game update to PAYDAY 2. It allows players to explore the new Infamy system and gain rewards such as skill tree bonuses along with masks, materials and patterns.$NL;$NL;With the free Infamy 2.0 update we go a step further by adding 20 more Infamy ranks and achievements as well as other rewards and unlocks. Will you accept the challenge of becoming the most infamous criminal, or will you fail halfway and fade away like so many other have?",
+  "uk": "Оновлення ''Лиха слава 2.0'' є другим пізньогеймним оновленням PAYDAY 2. Воно дозволяє гравцям дослідити нову систему Лихої слави і отримати винагороди, такі як бонуси до дерева навичок, маски, матеріали і візерунки.$NL;$NL;З безкоштовним оновленням ''Лиха слава 2.0'' ми йдемо далі, додаючи 20 нових рангів Лихої слави і досягнень, а також інші винагороди і розблоковки. Чи приймете ви виклик стати найвідомішим кримінальним злочинцем, чи ви провалитеся на півдорозі і зникнете, як багато інших?"
+ },
+ "b20e6f625c5e116d": {
+  "en": "Safe house Income",
+  "uk": "Дохід зі Схованки"
+ },
+ "b2aaa1eb2a899c33": {
+  "en": "Infamy",
+  "uk": "Лиха слава"
+ },
+ "ba6aaf3b9020a661": {
+  "en": "Infamy Leather Outfit: Infamy Dark",
+  "uk": "Лихославний одяг з шкіри: лихославний темний"
+ },
+ "bb8ed8c87666cc49": {
+  "en": "Buy a doctor bag dead drop",
+  "uk": "Придбайте тайник із медичною сумкою"
+ },
+ "bba30aa1820979c3": {
+  "en": "Upgrade your safe house yo.",
+  "uk": "Покращте свою Схованку."
+ },
+ "bc5c02a56399a600": {
+  "en": "The rewards for Infamy rank 100 will be released in a future update. You can still gain the rank and the rewards can be claimed once added to the game.",
+  "uk": "Нагороди за рівень лихої слави 100 будуть випущені в майбутньому оновленні. Ви все ще можете отримати рівень і нагороди можна буде отримати після додавання до гри."
+ },
+ "c47ea2d10e2d93bd": {
+  "en": "Unlocked at Infamy rank $rank;.",
+  "uk": "Розблоковується на рівні лихої слави $rank;."
+ },
+ "c5717ccb9cd1f06a": {
+  "en": "Use roman numerals to display Infamy rank next to player level.",
+  "uk": "Використовувати римські цифри для відображення рангу Лихої слави біля рівня гравця."
+ },
+ "c5f0a920ce21adbc": {
+  "en": "You can't go infamous when you have an active crime spree",
+  "uk": "Ви не можете здобути лиху славу під час активної кримінальної хвилі"
+ },
+ "c67d34b0a743c3b2": {
+  "en": "Infamy bonus",
+  "uk": "Бонус лихої слави"
+ },
+ "c8bc7101f078a648": {
+  "en": "Unlocking the Infamy tree",
+  "uk": "Розблокування дерева лихої слави"
+ },
+ "c92c87ec580fde92": {
+  "en": "BASIC: ##$basic;##$NL;Directly after you deploy an ammo bag, you can fire your weapon for ##$multibasic;## seconds without depleting your ammo.$NL;$NL;ACE: ##$pro;##$NL;You can fire ##$multipro;## seconds longer without depleting your ammo.",
+  "uk": "ОСНОВИ: ##$basic;##$NL;Відразу після того, як ви розмістите сумку з боєприпасами, ви можете стріляти зі зброї протягом ##$multibasic;## секунд без вичерпання боєприпасів.$NL;$NL;ПРОСУНУТИЙ: ##$pro;##$NL;Ви можете стріляти ##$multipro;## секунд довше без вичерпання боєприпасів."
+ },
+ "d152d76643a5a2d5": {
+  "en": "Infamy Leather Outfit: Infamy Red",
+  "uk": "Лихославний одяг з шкіри: лихославний червоний"
+ },
+ "d80500ab510de4af": {
+  "en": "You will gain one rank of Infamy. If you are at Infamy rank 100 or below, you will also receive an Infamy Reward.",
+  "uk": "Ви отримаєте один рівень Лихої слави. Якщо ви знаходитесь на рівні Лихої слави 100 або нижче, ви також отримаєте Нагороду за Лиху славу."
+ },
+ "db308f2c3f1a558e": {
+  "en": "Go Infamous",
+  "uk": "Здобути лиху славу"
+ },
+ "e072dff385a47289": {
+  "en": "This is the top floor of the Safe House. Dallas and Hoxton usually hang out in the planning room, while Clover keeps an eye on security in the surveillance room.",
+  "uk": "Це верхній поверх Схованки. Зазвичай Даллас та Гокстон тусуються у кімнаті планування, а Кловер спостерігає за безпекою у кімнаті спостереження."
+ },
+ "e0bcc3dad89aabc9": {
+  "en": "Infamy 2.0",
+  "uk": "Лиха слава 2.0"
+ },
+ "e28d704c6f42315f": {
+  "en": "The Infamy update",
+  "uk": "Оновлення ''Лиха слава''"
+ },
+ "e4887c9bf0d1ea33": {
+  "en": "You need to pay 200,000,000 from your offshore account to go infamous.",
+  "uk": "Вам потрібно заплатити 200 000 000 з вашого офшорного рахунку, щоб здобути лиху славу."
+ },
+ "e52526c88d19b996": {
+  "en": "Unlocks when you become Infamous",
+  "uk": "Розблоковується, коли ви здобуваєте лиху славу"
+ },
+ "ecbb3dd39efe1a64": {
+  "en": "A new weapon, Coins, and the \"Speed Talker\" trophy in the safe house.",
+  "uk": "Нова зброя, Континентальні Монети, та трофей ''Швидкий промовець'' у Схованці."
+ },
+ "ed9f0c158da14103": {
+  "en": "Reset upgradable safe house",
+  "uk": "Скинути прокачувану схованку"
+ },
+ "ef80fe1c77785b75": {
+  "en": "Item rewards have already been unlocked.$NL;Experience boost will be unlocked at Infamy rank $rank;",
+  "uk": "Нагороди за предмети вже розблоковано.$NL;Бонус за досвід буде розблоковано на рівні лихої слави $rank;"
+ },
+ "efdfcb155da9a069": {
+  "en": "[Go Infamous]",
+  "uk": "[Здобути лиху славу]"
+ },
+ "f2baf218b886b3ea": {
+  "en": "With Infamy Pool",
+  "uk": "З пулом лихої слави"
+ },
+ "f35aa31e3c96b2f2": {
+  "en": "Buy an ammo bag dead drop",
+  "uk": "Придбайте тайник із сумкою з боєприпасами"
+ },
+ "f6d44f74e459c1f6": {
+  "en": "As a new arrival to the criminal elite, the first order of business is for you to get gear and fanfare befitting someone of your status.$NL;$NL;BONUSES:$NL;Skill point requirements for each tier are reduced by ##$multibasic;##.$NL;Your infamous base drop rate is increased from ##$base_chance;## to ##$buffed_chance;##.$NL;Experience gained is increased by ##$xpboost;##.$NL;$NL;ITEMS:$NL;$NL;",
+  "uk": "Як новий прибулець до кримінальної еліти, першочерговим завданням є отримання обладнання та розголосу, гідного вашої стату.$NL;$NL;БОНУСИ:$NL;Вимоги до очок умінь для кожного рівня зменшено на ##$multibasic;##.$NL;Базовий шанс випадання лихославного предмета збільшено з ##$base_chance;## до ##$buffed_chance;##.$NL;Здобутий досвід збільшено на ##$xpboost;##.$NL;$NL;ПРЕДМЕТ:$NL;$NL;"
+ },
+ "faba1024093ea6a5": {
+  "en": "Buy a gas can dead drop",
+  "uk": "Придбайте тайник із каністрою бензину"
+ },
+ "fdb2c1ea5914d1e9": {
+  "en": "You need to be level 100 to go infamous",
+  "uk": "Вам потрібно бути 100 рівня, щоб здобути лиху славу"
+ },
+ "fe1c779c53dac2bf": {
+  "en": "If you proceed, your reputation level will be reset to level 0. Your first skill set will be reset, and all other skill sets will be suspended until you have enough points to use them again or you choose to reset them. All profiles will be assigned to use the reset skill set. If you have a weapon equipped that is level locked to 1 or higher it will be replaced with a weapon without a level lock. If no such weapon is available you will be given an AMCAR and/or a Chimano 88. Your profiles will keep assigned masks, outfits and perk deck.$NL;$NL;This is irreversible, and you CAN NOT get back what you sacrifice.$NL;$NL;You get to keep all your guns, mods, masks, patterns and materials. The cash in your offshore account will remain. You will gain one rank of Infamy, if you are at Infamy rank 100 or below you will also get an Infamy reward.",
+  "uk": "Якщо ви продовжите, ваш рівень репутації буде скинуто до рівня 0. Ваш перший набір навичок буде скинуто, а всі інші набори навичок будуть призупинені до тих пір, поки у вас не буде достатньо очок для їх використання або поки ви не вирішите скинути їх. Всі профілі будуть призначені для використання скинутого набору навичок. Якщо у вас є знаряддя, яке заблоковано на певному рівні, воно буде замінено на знаряддя без блокування рівня. Якщо такого знаряддя немає, вам буде видано AMCAR та/або Chimano 88. Ваші профілі збережуть призначені маски, спорядження та колоду.$NL;$NL;Це є незворотнім і ви НЕ МОЖЕТЕ повернути те, чим жертвуєте.$NL;$NL;Ви збережете всі ваші знаряддя, модифікації, маски, шаблони та матеріали. Кошти на вашому закордонному рахунку залишаться. Ви отримаєте один рівень Лихої слави, і якщо ви знаходитесь на рівні Лихої слави 100 або нижче, ви також отримаєте нагороду за Лиху славу."
+ },
+ "fedae45ec172ae0c": {
+  "en": "Doctor Bag",
+  "uk": "Медична сумка"
+ },
+ "ff9532b76c5c4007": {
+  "en": "A new weapon, Coins, and the \"A War Well Fought\" trophy in the safe house.",
+  "uk": "Нова зброя, Континентальні Монети, та трофей ''Війна, що пройшла добре'' у Схованці."
+ }
+}

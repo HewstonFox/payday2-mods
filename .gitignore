@@ -1,0 +1,20 @@
+# Local tooling: Python venv, DieselCrateBrowser binaries and archive
+tools/
+*.exe
+*.dll
+*.zip
+
+# Data extracted from the game (strings, fonts, game Lua). Never commit game files.
+extracted/
+*.bundle
+*.crate
+
+# Caches and editor/agent state
+__pycache__/
+*.py[cod]
+.omc/
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

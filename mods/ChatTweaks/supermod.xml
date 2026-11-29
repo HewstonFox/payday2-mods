@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<mod>
+	<assets base_path="assets/">
+		<!-- Chat Tweaks' own chat font (scripts/build_chat_font.py; JetBrains Mono + Roboto Condensed + Noto, SIL OFL). Loaded at
+		     runtime and used for chat text only. -->
+		<file name="fonts/chattweaks/chat.font"/>
+		<file name="fonts/chattweaks/chat.dds"/>
+	</assets>
+</mod>

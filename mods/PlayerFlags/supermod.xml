@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<mod>
+	<assets base_path="assets/">
+		<!-- Flag atlas built by dev/PlayerFlags/scripts/build_flags.py from flagcdn.com PNGs (public domain flag images). -->
+		<file name="guis/textures/playerflags/flags.dds"/>
+	</assets>
+</mod>

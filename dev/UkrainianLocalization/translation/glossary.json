@@ -1,0 +1,8 @@
+{
+	"_comment": "Term replacements applied to the community and machine translation (not to hand fixes) by scripts/build_loc.py. Plain substring replacements, case-sensitive, so list each capitalisation.",
+	"replace": [
+		["КРИЇВ", "СХОВАН"],
+		["Криїв", "Схован"],
+		["криїв", "схован"]
+	]
+}

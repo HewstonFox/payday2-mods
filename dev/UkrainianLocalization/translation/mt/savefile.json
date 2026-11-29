@@ -1,0 +1,50 @@
+{
+ "004637b17007ec51": {
+  "en": "PAYDAY 2",
+  "uk": "ДЕНЬ ЗАРПЛАТИ 2"
+ },
+ "24dcfc9c2c8beedf": {
+  "en": "$TEXT_WITH_DATE; - AUTO SAVE",
+  "uk": "$TEXT_WITH_DATE; – АВТОМАТИЧНЕ ЗБЕРЕЖЕННЯ"
+ },
+ "3c88d3d06a25e229": {
+  "en": "Game settings: Version $VERSION; or higher is required.",
+  "uk": "Налаштування гри: потрібна версія $VERSION; або новіша."
+ },
+ "55541d42e25b40fc": {
+  "en": "User specific game settings.",
+  "uk": "Спеціальні налаштування гри для користувача."
+ },
+ "58b63b1912c840e5": {
+  "en": "Loading...",
+  "uk": "Завантаження..."
+ },
+ "5f98501612ee97b7": {
+  "en": "Player progression: Version $VERSION; or higher is required.",
+  "uk": "Прогрес гравця: потрібна версія $VERSION; або вище."
+ },
+ "86869ba86fab1839": {
+  "en": "$TEXT; - $DATE;",
+  "uk": "$TEXT; - $DATE;"
+ },
+ "8db63936938575bf": {
+  "en": "",
+  "uk": ""
+ },
+ "8e0b75b50a8e9028": {
+  "en": "Removing...",
+  "uk": "Видалення..."
+ },
+ "a88fec861eda49db": {
+  "en": "Player statistics and game progression.",
+  "uk": "Статистика гравців і прогрес гри."
+ },
+ "b9fa27865bb9cc04": {
+  "en": "Saving...",
+  "uk": "Збереження..."
+ },
+ "ee71414f6bdb4da0": {
+  "en": "[New Save File]",
+  "uk": "[Новий файл збереження]"
+ }
+}

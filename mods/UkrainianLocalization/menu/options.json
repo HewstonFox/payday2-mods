@@ -1,0 +1,17 @@
+{
+	"menu_id": "ukrloc_options",
+	"parent_menu_id": "blt_options",
+	"title": "ukrloc_menu_title",
+	"description": "ukrloc_menu_desc",
+	"back_callback": "ukrloc_save",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "enabled",
+			"title": "ukrloc_opt_enabled",
+			"description": "ukrloc_opt_enabled_desc",
+			"callback": "ukrloc_toggle",
+			"value": "enabled"
+		}
+	]
+}

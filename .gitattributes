@@ -1,0 +1,8 @@
+# Keep LF everywhere: the mod reads loc/*.txt and JSON byte for byte.
+* text=auto eol=lf
+*.png binary
+*.dds binary
+*.ttf binary
+*.font binary
+*.texture binary
+*.merged_font binary

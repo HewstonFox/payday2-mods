@@ -1,0 +1,4 @@
+Flag images
+
+assets/guis/textures/playerflags/flags.dds is an atlas built from the 24 px high flag PNGs
+published by Flagpedia (https://flagcdn.com). National flag images are in the public domain.

@@ -1,0 +1,50 @@
+{
+ "07045c1dc5f1e4f6": {
+  "en": "Infamy Red",
+  "uk": "Лиха слава: червона"
+ },
+ "18e57422b07e1517": {
+  "en": "Infamy",
+  "uk": "ЛИХА СЛАВА"
+ },
+ "4a2261429af994d2": {
+  "en": "Doctor Bag",
+  "uk": "Медична сумка"
+ },
+ "4d1d943212d821ff": {
+  "en": "Infamy Leather",
+  "uk": "Шкіра лихої слави"
+ },
+ "5f63de7b11c1601e": {
+  "en": "Ammo Bag",
+  "uk": "Сумка з боєприпасами"
+ },
+ "7255da61447d313f": {
+  "en": "Infamy Dark",
+  "uk": "Лиха слава: темна"
+ },
+ "74e950d8775c76d9": {
+  "en": "To use the Ammo Bag, you place it by holding $BTN_USE_ITEM;. Once placed it cannot be moved, but it can be used by you and your crew by holding $BTN_INTERACT; to gain more ammunition. It can fully replenish the ammunition of one your weapons 4 times. When the Ammo Bag is depleted, it will disappear. You can see how many uses are left by looking at the Ammo Bag. $NL;$NL;The ammo bag is a portable bag, originally intended to allow soldiers to carry extra ammunition with them into combat.",
+  "uk": "Щоб використати сумку з боєприпасами, ви розміщуєте її, утримуючи $BTN_USE_ITEM;. Після розміщення її не можна переміщати, але ви і ваша команда можете користуватися нею, утримуючи $BTN_INTERACT;, щоб отримати більше боєприпасів. Вона може повністю поповнити боєзапас однієї зброї 4 рази. Коли боєкомплект буде вичерпано, вона зникне. Ви можете побачити, скільки залишилося набоїв, подивившись на сумку. $NL;$NL; Сумка з боєприпасами - це портативна сумка, спочатку призначена для того, щоб дозволити солдатам брати з собою в бій додаткові боєприпаси."
+ },
+ "78240784b49181bf": {
+  "en": "Infamy White",
+  "uk": "Лиха слава: біла"
+ },
+ "af55e9bd792a0ae9": {
+  "en": "Show your Infamy in a bold statement of red leather.",
+  "uk": "Продемонструйте свою лиху славу сміливою заявою червоної шкіри."
+ },
+ "f55a1c0237676893": {
+  "en": "His bike was broken. What a time to get stuck in the middle of nowhere. He was gonna miss the safe house Christmas party for sure. None of Jiro's Sake-Eggnog for Rust this year. Fuck. He grabbed his bag and started walking. The sun began to set over the snowy landscape. As he passed a run-down farmhouse, a wrenching scream came from inside. Rust hesitated. Not his business. But something changed his mind. Through a window, he could see someone on the floor, so he rushed inside to find an elderly lady who had fallen while decorating her tree. After helping her up, and tending to her injuries, he stayed for tea. Turns out there was an old classic bike, still working, in her barn, he was welcome to borrow. Maybe he wasn't going to miss that party after all...",
+  "uk": "Його мотоцикл зламався. Яке неподобство застрягти посеред ніде. Він точно пропустить різдвяну вечірку у Схованці. У цьому році йому не вистачить саке-ґоґґла Джіро. Та нічого не вдієш. Він взяв свій багаж і пішов пішки. Сонце почало сідати над сніжним пейзажем. Коли він проходив повз занедбану ферму, ізсередини пролунав разючий крик. Ржаст завагався. Не його діло. Але щось примусило його змінити думку. Через вікно він міг бачити когось на підлозі, тому він увірвався всередину і знайшов літню жінку, яка впала під час прикрашання ялинки. Після того, як він допоміг їй підвестися і залікував її травми, він залишився випити чаю. Виявилось, що в її сараї є старий класичний мотоцикл, який все ще працює, і господарка дозволила йому його позичити. Можливо, він таки не пропустить ту вечірку..."
+ },
+ "fbf5e364a39be42d": {
+  "en": "A truly legendary Enforcer mask.$NL;$NL;The story goes it was made for one of the premier hitters in the Pink Panther crew years back but he didn't have the guts to wear it. It'd draw too much attention.$NL;$NL;Not your concern.$NL;$NL;This mask is an Infamy tree reward. It can't drop during a Payday and it can't be sold. Instead, it can be returned to your mask stash for free, but any customization and the fee to put that together will be lost.",
+  "uk": "Справді легендарна маска Ката.$NL;$NL;За легендою, її виготовили для одного із найкращих виконавців із команди Pink Panther багато років тому, але він не мав сміливості її носити. Вона б привертала занадто багато уваги.$NL;$NL;Не ваша справа.$NL;$NL;Ця маска — нагорода за проходження дерева Лихої слави. Вона не може випасти під час Пограбування і не може бути продана. Натомість, її можна повернути до вашого сховища масок безкоштовно, але будь-які налаштування і плата за їх збереження буде втрачена."
+ },
+ "ffd10f983c9a7729": {
+  "en": "Infamy Dust",
+  "uk": "Пил лихої слави"
+ }
+}

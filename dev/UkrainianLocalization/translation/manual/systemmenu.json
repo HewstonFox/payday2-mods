@@ -1,0 +1,46 @@
+{
+ "21c8c8862e4e6043": {
+  "en": "You haven't visited the safe house yet. Would you like to go there now?",
+  "uk": "Ви ще не відвідували схованку. Чи хочете ви піти туди зараз?"
+ },
+ "3947e3fdecdc0712": {
+  "en": "Changes have been made to the Infamy tree.$NL;$NL;All your Infamy items have been reset and your Infamy points have been refunded.",
+  "uk": "Було внесено зміни до дерева Лихої слави.$NL;$NL;Усі ваші предмети Лихої слави було скинуто, і ваші очки Лихої слави повернуто."
+ },
+ "4dabc9316803b6d7": {
+  "en": "In the safe house",
+  "uk": "У схованці"
+ },
+ "57a7e5f71eae0664": {
+  "en": "Safe house",
+  "uk": "Схованка"
+ },
+ "6832ec249b791476": {
+  "en": "Do you want to go to your safe house?",
+  "uk": "Ви хочете піти до своєї схованки?"
+ },
+ "8febcf6427da13c7": {
+  "en": "Changes have been made to the Infamy system.$NL;$NL;All rewards have been moved to a linear progression system. Any Infamy items you've unlocked previously will remain unlocked and available to you.$NL;$NL;Any experience boosts you've unlocked in the previous system that now is on a higher level than your current profile will be locked until you reach that level. Any item rewards or experience boosts that now lie below your current Infamy rank will automatically be unlocked.$NL;$NL;The skill point reductions available to the first 5 ranks of Infamy will now all be available on the first rank of Infamy.",
+  "uk": "Було внесено зміни до системи Лихої слави.$NL;$NL;Усі нагороди перенесено до системи лінійного прогресу. Будь-які предмети Лихої слави, які ви розблокували раніше, залишаться розблокованими й доступними для вас.$NL;$NL;Будь-які підсилення досвіду, які ви розблокували в попередній системі й які тепер знаходяться на вищому рівні, ніж ваш поточний профіль, будуть заблоковані, доки ви не досягнете цього рівня. Будь-які нагороди чи підсилення досвіду, які тепер лежать нижче вашого поточного рангу Лихої слави, будуть автоматично розблоковані.$NL;$NL;Зниження вартості вмінь, доступне для перших 5 рангів Лихої слави, тепер буде доступне на першому ранзі Лихої слави."
+ },
+ "a2cc398aa735ccd3": {
+  "en": "Visit your safe house atleast once.",
+  "uk": "Відвідайте свою схованку хоча б один раз."
+ },
+ "b31c972111465696": {
+  "en": "Thanks for installing our demo!$NL;$NL;In this demo of PAYDAY 2, you can level up with your character to level 10. Please note that your save file for the demo can not be brought over to the full game.$NL;$NL;We in the OVERKILL crew hope you enjoy this demo. If you like what you see, you can buy PAYDAY 2 where you may gain may more levels through our Infamy system. The full game also includes more content like more heists, weapons, weapon modifications, masks and more.$NL;$NL;- The OVERKILL crew",
+  "uk": "Дякуємо за встановлення нашої демо!$NL;$NL;В цій демо-версії PAYDAY 2, ви можете підняти рівень персонажу до 10. Зверніть увагу, що збереження файлу для демо-версії не може бути перенесено до повної гри.$NL;$NL;Ми в команді OVERKILL сподіваємось, що вам сподобається ця демо. Якщо вам подобається те, що ви бачите, ви можете купити PAYDAY 2, де ви можете отримати більше рівнів через нашу систему Лихої слави. У повній грі також більше вмісту на кшталт більшої кількості пограбувань, зброї, масок і більше.$NL;$NL;- Команда OVERKILL"
+ },
+ "cad7d95c2df94107": {
+  "en": "Infamy",
+  "uk": "Лиха слава"
+ },
+ "da03fe9e0308ee11": {
+  "en": "In the safe house",
+  "uk": "У схованці"
+ },
+ "dd83f4442d4e1242": {
+  "en": "You don't have what it takes yet. To become infamous, you will need to get to reputation level $level; and pay a fee of $cash; from your offshore account along with your skill points and the rest of your spending cash.",
+  "uk": "Ви не маєте того, що потрібно. Щоб здобути лиху славу, вам потрібно отримати рівень репутації $level; та сплатити плату за $cash; з вашого офшорного рахунку разом з вашими очками вміння та рештою ваших витрат готівкою."
+ }
+}

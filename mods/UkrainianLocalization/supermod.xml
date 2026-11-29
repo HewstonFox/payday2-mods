@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<mod>
+	<!--
+		Cyrillic menu fonts redrawn from JetBrains Mono (weight 800, 75% width; SIL OFL, licenses/OFL-JetBrainsMono.txt) by
+		scripts/make_cyrillic_font.py, sized and aligned to the game's Latin DIN Engschrift. Only the Cyrillic members
+		of the game's merged fonts are replaced; Latin text keeps the game's own font.
+	-->
+	<assets base_path="assets/">
+		<file name="fonts/font_small_cyrillic.font"/>
+		<file name="fonts/font_small_cyrillic.texture"/>
+		<file name="fonts/font_medium_cyrillic.font"/>
+		<file name="fonts/font_medium_cyrillic.texture"/>
+		<file name="fonts/font_large_cyrillic.font"/>
+		<file name="fonts/font_large_cyrillic.texture"/>
+		<file name="fonts/font_large_cyrillic_shadow.font"/>
+		<file name="fonts/font_large_cyrillic_shadow.texture"/>
+		<!-- These merged fonts had no Cyrillic member at all, so any UI using them showed _ for every Cyrillic
+		     letter. Same lists as the game's, plus one Cyrillic font of the closest style. -->
+		<file name="fonts/font_small_noshadow_mf.merged_font"/>
+		<file name="fonts/font_medium_noshadow_mf.merged_font"/>
+		<file name="fonts/font_small_shadow_mf.merged_font"/>
+		<file name="fonts/font_eurostile_ext_mf.merged_font"/>
+	</assets>
+</mod>
