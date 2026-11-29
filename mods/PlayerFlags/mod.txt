@@ -1,6 +1,6 @@
 {
 	"name": "Player Flags",
-	"description": "Shows the country flag from each player's public Steam profile next to their name: lobby hosts on Crime.net, players in the lobby and on the mission briefing screen, in the lobby and heist chat, and on the in-heist teammate panels. Click a host name on Crime.net to open their Steam profile. Other mods (No Russians) use it to look up countries.",
+	"description": "Shows the country flag from each player's public Steam profile next to their name: lobby hosts on Crime.net, players in the lobby and on the mission briefing screen, in the lobby and heist chat, and on the in-heist teammate panels. Click a host name on Crime.net to open their Steam profile.",
 	"author": "Hewston",
 	"contact": "",
 	"version": "1.0.0",

@@ -1,6 +1,6 @@
 -- Crime.net markers: colour the host name and marker of flagged lobbies (red for Russia, yellow for
 -- Ukraine), warn when you open a Russian host's lobby, and remove lobbies at once when hiding is on and a
--- lookup comes back Russian. Flags and click-to-open-profile belong to the Player Flags mod.
+-- lookup comes back Russian.
 pcall(dofile, ModPath .. "lua/core.lua")
 -- dofile does not pass return values through in the game, so read the global the core sets.
 local NR = rawget(_G, "NoRussians")
@@ -8,7 +8,6 @@ if not NR then
 	log("[No Russians] core failed to load, " .. tostring(ModPath) .. " disabled")
 	return
 end
-NR:pf()
 
 -- The engine's global alive() checks that a GUI object was not destroyed.
 local alive = rawget(_G, "alive") or function(o)
@@ -82,8 +81,7 @@ function CrimeNetGui:check_job_pressed(x, y, ...)
 		end
 	end
 	local r = check_job_pressed(self, x, y, ...)
-	-- Player Flags handled the click itself when it opened the host's Steam profile instead.
-	if r and pressed and not self._pf_opened_profile and NR:should_warn(pressed.host_id) then
+	if r and pressed and NR:should_warn(pressed.host_id) then
 		pcall(warn, pressed.nr_host_name)
 	end
 	return r

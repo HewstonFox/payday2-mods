@@ -1,4 +1,4 @@
--- Offline test for mods/NoRussians without Player Flags: its own Steam profile lookup (lua/service.lua),
+-- Offline test for mods/NoRussians' Steam profile lookup (lua/service.lua),
 -- cache expiry, RU/UA classification, hiding and kicking, the profile-language guess and the chat sender.
 local fails = 0
 local function check(name, got, want)
@@ -22,8 +22,6 @@ dofile(MOD .. "lua/core.lua")
 local NR = NoRussians
 local S = NR.own
 check("own service loaded", S ~= nil, true)
-check("no player flags", NR:pf(), nil)
-check("uses own service", NR:svc(), S)
 local clock = 1000000
 S.now = function() return clock end
 
@@ -83,7 +81,7 @@ NR:lookup(UA .. "")
 NR:lookup("76561198000000009")
 check("paused after a failure", #requests, n + 1)
 
--- chat: the sender is captured without Player Flags
+-- chat: the sender is captured by chat.lua
 ChatManager = { receive_message_by_peer = function(self, channel, peer, msg) self:_receive_message(channel, peer.name, msg, "white") end,
 	_receive_message = function(self, channel, name, msg, color) self.last_color = color end }
 dofile(MOD .. "lua/chat.lua")
@@ -94,10 +92,10 @@ local ua_peer = { name = "Taras", user_id = function() return "epic" end, accoun
 function ua_peer:name() return "Taras" end
 S.cache[UA].t = clock
 cm:receive_message_by_peer(1, ua_peer, "hi")
-check("chat colours by sender without player flags", cm.last_color, Color(1, 0.84, 0))
+check("chat colours by sender", cm.last_color, Color(1, 0.84, 0))
 check("chat sender cleared", NR._chat_peer, nil)
 
 os.remove(tmp .. "no_russians.json")
 os.remove(tmp .. "no_russians_cache.json")
-print(fails == 0 and "norussians standalone: all passed" or ("norussians standalone: " .. fails .. " failed"))
+print(fails == 0 and "norussians lookup: all passed" or ("norussians lookup: " .. fails .. " failed"))
 return fails

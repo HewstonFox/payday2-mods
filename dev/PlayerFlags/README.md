@@ -9,8 +9,7 @@ SuperBLT mod, no dependencies. Shows the country flag from each player's public 
 
 Settings in Mod Options > Player Flags: flags on/off, each place on/off, click-to-open-profile, and "Forget checked
 profiles". The country comes from `steamcommunity.com/profiles/<id>?xml=1` (no API key), at most 3 requests at a time,
-a 30 s pause after a failure, cached for 2 days in `mods/saves/player_flags_cache.json` (the first start imports
-No Russians' old `no_russians_cache.json`). Private profiles, profiles without a country and Epic crossplay players
+a 30 s pause after a failure, cached for 2 days in `mods/saves/player_flags_cache.json`. Private profiles, profiles without a country and Epic crossplay players
 get no flag. Countries without a drawn flag show their two-letter code.
 
 ```
@@ -40,10 +39,6 @@ Global `PlayerFlags` (mod priority 100, so it loads before mods with a lower pri
 | `PlayerFlags:make_flag(parent, code, name, h)` | draw a flag panel `h` pixels tall in `parent` |
 | `PlayerFlags:chat_peer()` | the peer whose chat message is being shown, during `ChatManager:receive_message_by_peer` |
 | `PlayerFlags:refresh_lobby_name(peer_id)` | redraw a lobby name (`ContractBoxGui:update_character`) |
-
-No Russians works without Player Flags (it has its own copy of the lookup). When both are installed it uses
-`lookup`/`entry` for the country, `add_profile_extra` for its profile-language guess and `changed` after a player's
-mod list arrives (to recolour names), so each profile is fetched once. It never adds or changes flags.
 
 ## Other mods
 

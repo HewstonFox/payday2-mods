@@ -1,5 +1,5 @@
--- Offline test for mods/NoRussians with mods/PlayerFlags installed (see norussians_standalone_test.lua for alone): classification, guesses, decisions, the guess
--- flag and profile hint it gives Player Flags, and the lobby filter. Player Flags' own tests cover the lookup.
+-- Offline test for mods/NoRussians: classification, guesses (mods, profile language, name), decisions and the
+-- lobby filter. norussians_lookup_test.lua covers the lookup queue, cache and chat sender.
 local fails = 0
 local function check(name, got, want)
 	if got ~= want then
@@ -9,7 +9,6 @@ local function check(name, got, want)
 end
 
 local NRMOD = MOD
-local PFMOD = ROOT .. "mods/PlayerFlags/"
 local tmp = (os.getenv("TEMP") or os.getenv("TMPDIR") or "/tmp"):gsub("\\", "/") .. "/norussians_test_"
 SavePath = tmp
 log = function() end
@@ -19,28 +18,14 @@ dohttpreq = function(url, cb)
 	table.insert(requests, { url = url, cb = cb })
 end
 
--- No Russians before Player Flags: it must wait and attach later.
 ModPath = NRMOD
 dofile(NRMOD .. "lua/core.lua")
 local NR = NoRussians
-check("no player flags yet", NR:pf(), nil)
-check("unknown without player flags", NR:classify("76561198000000001"), "unknown")
-check("own service without player flags", NR:svc(), NR.own)
-check("status without player flags", (NR:status("76561198000000001")), "nr_status_checking")
+local S = NR.own
+local clock = 1000000
+S.now = function() return clock end
 local early_heard
 NR:add_listener(function(id) early_heard = id end)
-
-ModPath = PFMOD
-dofile(PFMOD .. "lua/core.lua")
-local PF = PlayerFlags
-local clock = 1000000
-PF.now = function() return clock end
-check("attaches to player flags", NR:pf(), PF)
-check("uses player flags once installed", NR:svc(), PF)
-check("attaches once", #PF._profile_extras, 1)
-check("adds no flag fallback", #PF._flag_fallbacks, 0)
-NR:pf()
-check("still once", #PF._profile_extras, 1)
 
 local RU, UA, PRIV = "76561198000000001", "76561198000000002", "76561198000000003"
 local function profile(privacy, location)
@@ -51,17 +36,17 @@ end
 NR:lookup(RU)
 NR:lookup(UA)
 NR:lookup(PRIV)
-check("lookups go through player flags", #requests, 3)
+check("three lookups", #requests, 3)
 requests[1].cb(profile("public", "Saint Petersburg, Russian Federation"))
 requests[2].cb(profile("public", "Kyiv, Ukraine"))
 requests[3].cb(profile("private"))
-check("listener added before player flags hears", early_heard, PRIV)
+check("listener hears lookups", early_heard, PRIV)
 check("classified ru", NR:classify(RU), "ru")
 check("ua classified", NR:classify(UA), "ua")
 check("private unknown", NR:classify(PRIV), "unknown")
-clock = clock + PF.TTL_COUNTRY + 1
+clock = clock + S.TTL_COUNTRY + 1
 check("expired is unknown", NR:classify(RU), "unknown")
-clock = clock - PF.TTL_COUNTRY - 1
+clock = clock - S.TTL_COUNTRY - 1
 
 -- names
 check("ukrainian name", NR.name_looks_russian("Їжак Мирослав"), false)
@@ -83,7 +68,6 @@ NR.settings.name_guess = true
 check("name guess highlights unknown", NR:highlight_kind(PRIV, "Пыжов"), "ru?")
 check("name guess ignored for known country", NR:highlight_kind(UA, "Пыжов"), "ua")
 check("name guess never kicks", NR:should_kick(PRIV, false), false)
-check("name guess has no flag", PF:flag_code(PRIV), nil)
 NR.settings.name_guess = false
 check("no name guess", NR:highlight_kind(PRIV, "Пыжов"), nil)
 
@@ -99,7 +83,7 @@ check("words neutral", NR.word_hint("VanillaHUD Plus"), nil)
 check("mods ru", NR.mods_hint({ "BeardLib", "Русификатор PAYDAY 2" }), "ru")
 check("mods ua", NR.mods_hint({ "Ukrainian Localization", "Chat Tweaks" }), "ua")
 check("mods mixed cancel", NR.mods_hint({ "Russian Localization", "Ukrainian Localization" }), nil)
-check("no russians mod ignored", NR.mods_hint({ "No Russians", "Player Flags" }), nil)
+check("no russians mod ignored", NR.mods_hint({ "No Russians" }), nil)
 local names = NR.parse_mods_string("BeardLib|1|Russian Translation|2|SuperBLT|3|")
 check("mods string parsed", #names .. names[2], "3Russian Translation")
 check("mods string empty", #NR.parse_mods_string(nil), 0)
@@ -111,25 +95,24 @@ local function prof(summary, groups)
 	return "<profile><privacyState>public</privacyState><location><![CDATA[]]></location><summary><![CDATA["
 		.. (summary or "") .. "]]></summary><groups>" .. g .. "</groups></profile>"
 end
--- The hint is computed by Player Flags' parser through the extra No Russians registered.
-check("profile hint ru text", PF.parse_profile(prof("Играю по вечерам, пишите")).h, "ru")
-check("profile hint ua groups", PF.parse_profile(prof("", { "PAYDAY 2 Україна" })).h, "ua")
-check("profile hint conflict", PF.parse_profile(prof("Играю по вечерам", { "Ukrainian gamers" })).h, nil)
-check("no hint for a country", PF.parse_profile(profile("public", "Russian Federation")).h, nil)
+-- The hint is computed at parse time by the profile extra No Russians registers on its lookup.
+check("profile hint ru text", S.parse_profile(prof("Играю по вечерам, пишите")).h, "ru")
+check("profile hint ua groups", S.parse_profile(prof("", { "PAYDAY 2 Україна" })).h, "ua")
+check("profile hint conflict", S.parse_profile(prof("Играю по вечерам", { "Ukrainian gamers" })).h, nil)
+check("no hint for a country", S.parse_profile(profile("public", "Russian Federation")).h, nil)
 check("short cyrillic is no hint", NR.text_hint("Играю"), nil)
-check("profile without hint", PF.parse_profile(prof("gg")).h, nil)
+check("profile without hint", S.parse_profile(prof("gg")).h, nil)
 local LIKE = "76561198000000010"
-PF.cache[LIKE] = PF.parse_profile(prof("Играю по вечерам"))
-PF.cache[LIKE].t = clock
+S.cache[LIKE] = S.parse_profile(prof("Играю по вечерам"))
+S.cache[LIKE].t = clock
 check("likely ru from profile", NR:likely(LIKE), "ru")
 check("likely kind", NR:highlight_kind(LIKE, "x"), "ru?")
-check("guess draws no flag", PF:flag_code(LIKE), nil)
 check("likely never kicks", NR:should_kick(LIKE, false), false)
 check("likely never hides", NR:should_hide_lobby(LIKE, false), false)
 local changed
-PF:add_listener(function(id) changed = id end)
+NR:add_listener(function(id) changed = id end)
 NR:note_mods(LIKE, { "Ukrainian Localization" })
-check("mods change notifies player flags", changed, LIKE)
+check("mods change notifies listeners", changed, LIKE)
 check("mods conflict with profile", NR:likely(LIKE), nil)
 changed = nil
 NR:note_mods(LIKE, { "Ukrainian Localization" })
@@ -144,7 +127,7 @@ NR.settings.show_likely = false
 check("guesses off", NR:highlight_kind(PRIV, "x"), nil)
 NR.settings.show_likely = true
 check("status likely", (NR:status(PRIV)), "nr_status_likely_ru")
-check("status from player flags", (NR:status(RU)), "pf_status_country")
+check("status country", (NR:status(RU)), "nr_status_country")
 NR:note_mods(PRIV, {})
 
 -- Epic crossplay players: keyed by their Epic id, only guesses apply, never hidden or kicked
@@ -188,13 +171,12 @@ check("kind ua", NR:highlight_kind(UA, "x"), "ua")
 check("kind private", NR:highlight_kind(PRIV, "x"), nil)
 NR.settings.highlight_ukrainians = false
 check("ua off", NR:highlight_kind(UA, "x"), nil)
-check("ua flag still drawn", PF:flag_code(UA), "UA")
 NR.settings.highlight_ukrainians = true
 
--- chat peer comes from Player Flags
-PF._chat_peer = "peer"
+-- chat peer is set by chat.lua
+NR._chat_peer = "peer"
 check("chat peer", NR:chat_peer(), "peer")
-PF._chat_peer = nil
+NR._chat_peer = nil
 
 -- lobby filter wrapper
 ModPath = NRMOD
@@ -211,7 +193,5 @@ NR.settings.hide_lobbies = false
 check("filter off", (mm:is_server_ok(false, { owner_id = RU }, {}, false)), true)
 
 os.remove(tmp .. "no_russians.json")
-os.remove(tmp .. "player_flags.json")
-os.remove(tmp .. "player_flags_cache.json")
 print(fails == 0 and "norussians: all passed" or ("norussians: " .. fails .. " failed"))
 return fails

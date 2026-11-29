@@ -1,13 +1,13 @@
 # PAYDAY 2 mods
 
-SuperBLT mods, one folder each, all independent (No Russians shares Player Flags' country lookup when both are installed). See [PLAN.md](PLAN.md) for the original feature plan.
+SuperBLT mods, one folder each, all independent of each other. See [PLAN.md](PLAN.md) for the original feature plan.
 
 | Mod | What it does |
 |---|---|
 | [UkrainianLocalization](dev/UkrainianLocalization/README.md) | Ukrainian translation, Cyrillic menu fonts, case fix for і ї є ґ (one on/off setting) |
 | [ChatTweaks](dev/ChatTweaks/README.md) | chat input that behaves like a text field, and a chat font with Ukrainian letters |
 | [PlayerFlags](dev/PlayerFlags/README.md) | country flags from the Steam profile next to player names (Crime.net, lobby, chat, HUD) |
-| [NoRussians](dev/NoRussians/README.md) | Russian highlight, hide, warn and kick; works alone, shares PlayerFlags' lookup when installed |
+| [NoRussians](dev/NoRussians/README.md) | Russian highlight, hide, warn and kick |
 
 Layout:
 

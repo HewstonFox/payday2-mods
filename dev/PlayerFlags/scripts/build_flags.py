@@ -1,4 +1,4 @@
-"""Build No Russians' flag atlas from a folder of flag PNGs named by ISO 3166 alpha-2 code (ua.png, ...).
+"""Build Player Flags' flag atlas from a folder of flag PNGs named by ISO 3166 alpha-2 code (ua.png, ...).
 
 Source used: flagcdn.com h24 PNGs (flag images are public domain), e.g.
     curl https://flagcdn.com/h24/ua.png

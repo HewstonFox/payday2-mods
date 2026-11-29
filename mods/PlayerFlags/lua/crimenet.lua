@@ -117,7 +117,7 @@ end
 
 local check_job_pressed = CrimeNetGui.check_job_pressed
 
--- self._pf_opened_profile tells mods that wrap this (No Russians' join warning) that the click opened a profile.
+-- self._pf_opened_profile tells mods that wrap this that the click opened a profile.
 function CrimeNetGui:check_job_pressed(x, y, ...)
 	self._pf_opened_profile = nil
 	if PF.settings.open_profile then

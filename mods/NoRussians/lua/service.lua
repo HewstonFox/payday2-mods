@@ -1,7 +1,6 @@
--- No Russians' own Steam profile country lookup, used when the Player Flags mod is not installed (with it,
--- No Russians uses Player Flags' lookup instead, so each profile is fetched once). Same interface as the
--- PlayerFlags subset No Russians needs: lookup, entry, status, code_for_country, add_listener, changed,
--- add_profile_extra. The country comes from the public profile XML (steamcommunity.com/profiles/<id>?xml=1).
+-- No Russians' Steam profile country lookup (NR.own): lookup, entry, status, code_for_country, add_listener,
+-- changed, add_profile_extra. The country comes from the public profile XML
+-- (steamcommunity.com/profiles/<id>?xml=1, no API key), cached for 2 days in mods/saves/no_russians_cache.json.
 local NR = rawget(_G, "NoRussians")
 if not NR or NR.own then
 	return
@@ -26,7 +25,7 @@ local S = {
 }
 NR.own = S
 
--- Only Russia and Ukraine matter here; Player Flags has the full country table.
+-- Only Russia and Ukraine matter here.
 S.country_codes = {
 	russianfederation = "RU",
 	russia = "RU",

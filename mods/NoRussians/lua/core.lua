@@ -1,7 +1,5 @@
 -- Shared state for No Russians. Every hook file dofile()s this; it only initialises once.
--- The country comes from each player's public Steam profile: through the Player Flags mod when it is installed
--- (one lookup and cache for both mods), otherwise through No Russians' own copy in lua/service.lua.
--- No Russians never draws flags.
+-- The country comes from each player's public Steam profile, looked up and cached by lua/service.lua (NR.own).
 -- Private profiles and profiles without a country are "unknown" and never hidden or kicked.
 if rawget(_G, "NoRussians") then
 	return NoRussians
@@ -10,7 +8,7 @@ end
 NoRussians = {}
 local NR = NoRussians
 
-NR.VERSION = "1.0.0"
+NR.VERSION = "1.0.1"
 NR.mod_path = ModPath
 NR.settings_file = SavePath .. "no_russians.json"
 
@@ -38,7 +36,7 @@ NR.belarusian_letters = { "ў", "Ў" }
 NR.russian_words = { "russian", "rus loc", "rusloc", "русск", "Русск", "русиф", "Русиф", "росси", "Росси", "локализ",
 	"Локализ", "перевод", "Перевод" }
 NR.ukrainian_words = { "ukrain", "україн", "Україн", "украин", "Украин", "локаліз", "Локаліз", "переклад", "Переклад" }
-NR.ignored_mods = { ["no russians"] = true, ["player flags"] = true }
+NR.ignored_mods = { ["no russians"] = true }
 
 NR._mod_hints = {} -- steam id -> "ru" | "ua" from the mods they run (this session only)
 NR._listeners = {} -- fn(id, entry) after every lookup and every change, whichever service runs it
@@ -185,22 +183,6 @@ local function profile_extra(xml, entry)
 	end
 end
 
--- Player Flags, when installed (its global exists once any of its hook files ran). Optional.
-function NR:pf()
-	local pf = rawget(_G, "PlayerFlags")
-	if pf and not self._pf_attached then
-		self._pf_attached = true
-		pf:add_profile_extra(profile_extra)
-		pf:add_listener(emit)
-	end
-	return pf
-end
-
--- The country service in use: Player Flags if installed, otherwise our own (lua/service.lua).
-function NR:svc()
-	return self:pf() or self.own
-end
-
 function NR.is_steam_id(id)
 	return type(id) == "string" and id:match("^7656119%d%d%d%d%d%d%d%d%d%d$") ~= nil
 end
@@ -242,7 +224,7 @@ function NR:note_mods(id, names)
 	local hint = self.mods_hint(names)
 	if self._mod_hints[id] ~= hint then
 		self._mod_hints[id] = hint
-		local svc = self:svc()
+		local svc = self.own
 		if svc then
 			svc:changed(id) -- recolour their name
 		end
@@ -251,7 +233,7 @@ end
 
 -- Calls cb(id, entry) once the profile is in; immediately when cached.
 function NR:lookup(id, cb)
-	local svc = self:svc()
+	local svc = self.own
 	if svc then
 		svc:lookup(id, cb)
 	end
@@ -263,20 +245,20 @@ function NR:add_listener(fn)
 end
 
 function NR:changed(id)
-	local svc = self:svc()
+	local svc = self.own
 	if svc then
 		svc:changed(id)
 	end
 end
 
 function NR:entry(id)
-	local svc = self:svc()
+	local svc = self.own
 	return svc and svc:entry(id)
 end
 
 -- "ru", "ua", "other", "unknown" (private, no country set, or not looked up yet).
 function NR:classify(id)
-	local svc = self:svc()
+	local svc = self.own
 	local e = svc and svc:entry(id)
 	if not e or e.s ~= "country" then
 		return "unknown"
@@ -298,7 +280,7 @@ function NR:status(id)
 	if guess then
 		return "nr_status_likely_" .. guess, {}
 	end
-	local svc = self:svc()
+	local svc = self.own
 	if svc then
 		return svc:status(id)
 	end
@@ -381,10 +363,9 @@ function NR:any_player_feature()
 	return s.highlight_players or s.kick_players or s.announce_players or s.show_likely
 end
 
--- The peer whose chat message is being shown (set by chat.lua, or by Player Flags), or nil.
+-- The peer whose chat message is being shown (set by chat.lua), or nil.
 function NR:chat_peer()
-	local pf = self:pf()
-	return self._chat_peer or (pf and pf.chat_peer and pf:chat_peer()) or nil
+	return self._chat_peer
 end
 
 -- Redraw a lobby player's name (ContractBoxGui), which re-applies our colour.
@@ -427,6 +408,6 @@ if NR.own then
 	NR.own:add_profile_extra(profile_extra)
 	NR.own:add_listener(emit)
 end
-NR:log("loaded v" .. NR.VERSION .. (NR:pf() and ", using Player Flags' country lookup" or ""))
+NR:log("loaded v" .. NR.VERSION)
 
 return NR

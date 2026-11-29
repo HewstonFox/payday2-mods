@@ -1,6 +1,6 @@
 -- Player Flags: looks up the country on each player's public Steam profile
 -- (steamcommunity.com/profiles/<id>?xml=1, no API key) and draws its flag next to their name.
--- Other mods (No Russians) use this as their country service: lookup(), country_code(), add_listener().
+-- Other mods can use it as a country service: lookup(), country_code(), add_listener().
 -- Every hook file dofile()s this; it only initialises once.
 if rawget(_G, "PlayerFlags") then
 	return PlayerFlags
@@ -77,8 +77,7 @@ function PF:load()
 			self.settings[k] = v
 		end
 	end
-	-- No Russians before 0.8 kept the same cache under its own name.
-	local cache = read_json(self.cache_file) or read_json(SavePath .. "no_russians_cache.json") or {}
+	local cache = read_json(self.cache_file) or {}
 	local now = self:now()
 	for id, e in pairs(cache) do
 		if type(e) == "table" and self:_fresh(e, now) then

@@ -7,7 +7,6 @@ if not NR then
 	log("[No Russians] core failed to load, " .. tostring(ModPath) .. " disabled")
 	return
 end
-NR:pf()
 
 -- Whose message is being shown, while receive_message_by_peer runs.
 local receive_message_by_peer = ChatManager.receive_message_by_peer

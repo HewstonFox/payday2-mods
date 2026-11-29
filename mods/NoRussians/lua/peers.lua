@@ -7,7 +7,6 @@ if not NR then
 	log("[No Russians] core failed to load, " .. tostring(ModPath) .. " disabled")
 	return
 end
-NR:pf()
 
 local function session()
 	return managers.network and managers.network:session()

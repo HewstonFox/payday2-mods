@@ -1,5 +1,5 @@
 -- Lobby screen: colour a flagged player's name (not the level part), red for Russia and yellow for
--- Ukraine (dimmer for a guess). Player Flags, if installed, draws the flag.
+-- Ukraine (dimmer for a guess).
 pcall(dofile, ModPath .. "lua/core.lua")
 -- dofile does not pass return values through in the game, so read the global the core sets.
 local NR = rawget(_G, "NoRussians")
@@ -7,7 +7,6 @@ if not NR then
 	log("[No Russians] core failed to load, " .. tostring(ModPath) .. " disabled")
 	return
 end
-NR:pf()
 
 local alive = rawget(_G, "alive") or function(o)
 	return o ~= nil

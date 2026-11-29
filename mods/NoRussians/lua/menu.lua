@@ -5,7 +5,6 @@ if not NR then
 	log("[No Russians] core failed to load, " .. tostring(ModPath) .. " disabled")
 	return
 end
-NR:pf()
 
 Hooks:Add("LocalizationManagerPostInit", "NoRussians_Loc", function(loc)
 	-- Ukrainian strings when the Ukrainian Localization mod is installed and switched on.
